@@ -124,7 +124,13 @@
     },
     {
       "type": "text",
-      "html": "<h3>The result</h3><p class=\"ta-l\">The MiSTer is now the easiest thing in the room to use: turn it on and pick up a controller. Everything is on the card, so nothing waits on the internet. Next, I'm packaging CELL as a free download for other MiSTer and CRT fans.</p>"
+      "html": "<h3>The result</h3><p class=\"ta-l\">The MiSTer is now the easiest thing in the room to use: turn it on and pick up a controller. Everything is on the card, so nothing waits on the internet. CELL is now a free download for other MiSTer and CRT fans: a setup app for Mac, Windows or Linux finds your games, fetches box art and installs it on the SD card.</p>"
+    }
+  ],
+  "links": [
+    {
+      "label": "Download CELL (free)",
+      "href": "https://github.com/hotdog-face/cell/releases/latest"
     }
   ]
 }
