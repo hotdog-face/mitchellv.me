@@ -16,12 +16,6 @@
     "image": "cover",
     "line": "2026 · Build · MiSTer launcher for CRT TVs"
   },
-  "links": [
-    {
-      "label": "View on GitHub",
-      "href": "https://github.com/hotdog-face/cell"
-    }
-  ],
   "background": "#121214",
   "dark": true,
   "modules": [
@@ -130,7 +124,7 @@
     },
     {
       "type": "text",
-      "html": "<h3>The result</h3><p class=\"ta-l\">The MiSTer is now the easiest thing in the room to use: turn it on and pick up a controller. Everything is on the card, so nothing waits on the internet. I'm sharing CELL as open source for other MiSTer and CRT fans.</p>"
+      "html": "<h3>The result</h3><p class=\"ta-l\">The MiSTer is now the easiest thing in the room to use: turn it on and pick up a controller. Everything is on the card, so nothing waits on the internet. Next, I'm packaging CELL as a free download for other MiSTer and CRT fans.</p>"
     }
   ]
 }
