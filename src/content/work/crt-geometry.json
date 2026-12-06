@@ -3,31 +3,46 @@
   "pageTitle": "TV Geometry | Mitchell Vizensky",
   "slug": "crt-geometry",
   "order": 0.55,
-  "description": "<p>A phone remote for a CRT's hidden service menu. It shows what each geometry and convergence setting does in pictures, turns a dragged outline of the picture into suggested fixes, and saves them safely, all over infrared, without opening the set.</p>",
+  "description": "<p>Software that makes the hidden service menu of an old Sony CRT easy to use. I built it to bring the picture of a rare 40-inch Sony back into shape, and shared it with the CRT community that keeps these TVs alive.</p>",
   "meta": {
     "date": "2026",
-    "fields": ["Product design", "Development", "Hardware"]
+    "fields": [
+      "Product design",
+      "Development",
+      "Hardware"
+    ]
   },
   "card": {
     "image": "cover",
-    "line": "2026 · Build · Open-source CRT calibration tool"
+    "line": "2026 · Build · CRT calibration tool"
   },
   "links": [
-    { "label": "View on GitHub", "href": "https://github.com/hotdog-face/crt-geometry" }
+    {
+      "label": "View on GitHub",
+      "href": "https://github.com/hotdog-face/crt-geometry"
+    }
   ],
   "background": "#121214",
   "dark": true,
   "modules": [
     {
       "type": "image",
-      "name": "before-after",
-      "width": 1820,
-      "height": 556,
-      "alt": "A Sony KV-40XBR800 showing a test grid with a circle: before, the picture is tilted and the circle is lopsided; after, the grid is level and the circle is round"
+      "name": "results",
+      "width": 1522,
+      "height": 1023,
+      "alt": "Before and after on the Sony KV-40XBR800: the 240p Test Suite menu goes from bent and off-center to straight and centered, and the test grid goes from bowed and tilted with red edges cut off to square, level and fully on screen"
     },
     {
       "type": "text",
-      "html": "<h3>The menu you're not supposed to touch</h3><p class=\"ta-l\">Old Sony Trinitrons keep their picture geometry in a hidden service menu: page after page of abbreviations like HPOS, VPIN and UCP, each a number with no explanation. Change the wrong one and the picture bends; forget the exact save sequence and an hour of work disappears when the TV turns off. I wanted my 40-inch XBR800 to look right without guessing, so I designed a tool that makes the menu readable.</p><ul class=\"ta-l\"><li><strong>Pictures, not abbreviations.</strong> Every setting is a card with a small drawing of what lower and higher do. A ✓ / ⇄ check on each card catches the ones that work backwards on a given set.</li><li><strong>Show it what's wrong.</strong> Drag the corners of an outline until it matches the picture on the TV, and the tool works out which settings fix that shape, with Apply buttons for one change or all of them.</li><li><strong>Hard to break.</strong> Before any change it confirms which page the TV is really on, it refuses settings that must never change, and it saves with the exact key timing the set needs, then checks the save stuck.</li></ul>"
+      "html": "<h3>A holy grail with a crooked picture</h3><p class=\"ta-l\">The Sony KV-40XBR800 is the largest CRT TV Sony ever made: a 40-inch flat-screen Trinitron that weighs close to 300 pounds and is rarely found in working order. For retro games it's a holy grail of televisions. Like many of the flat-faced Trinitrons, though, mine came with a picture that needed work: bowed sides, a tilt, corners that bent in, and colors that didn't quite line up at the edges.</p><p class=\"ta-l\">Preserving these sets matters to me. Nobody makes them anymore, and every one that gets fixed instead of thrown away keeps a piece of how these games were meant to look.</p>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>Why the normal way is so hard</h3><p class=\"ta-l\">The fix lives in a secret service menu that only opens with a key combination on the original Sony remote. Inside are dozens of pages of cryptic abbreviations like HPOS, VPIN and UCP, each just a number. You change one value with the remote, walk back to see what moved, and guess again. There's no description of what anything does, some settings work backwards, and if the save isn't pressed in exactly the right way, an evening of adjustments disappears when the TV turns off.</p>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>What the software does</h3><ul class=\"ta-l\"><li><strong>Pictures, not abbreviations.</strong> Every setting is a card with a drawing of what lower and higher do, and a quick check to catch the ones that run backwards on a given set.</li><li><strong>Show it what's wrong.</strong> Drag an outline until it matches the picture on the TV, and the software works out which settings fix that shape, with buttons to apply one change or all of them.</li><li><strong>From the couch.</strong> It opens on a phone and sends the remote's own signals through a small infrared blaster, so I can adjust while watching the screen.</li><li><strong>Hard to break.</strong> It confirms which page the TV is really on before changing anything, refuses settings that must never change, saves with the exact timing the set needs and then checks the save stuck.</li></ul>"
     },
     {
       "type": "image",
@@ -47,7 +62,15 @@
     },
     {
       "type": "text",
-      "html": "<h3>How it works</h3><p class=\"ta-l\">A thumb-sized M5Stack ATOM Lite on USB acts as the remote: its built-in infrared LED sends the TV's own key codes. The app runs on a computer and opens on a phone, so I can stand at the TV and adjust while watching a test pattern from the 240p Test Suite. A phone photo of the screen is saved with the values at that moment, so any good state can be found again.</p><p class=\"ta-l\">I used it to fix my XBR800's tilt, pincushion and corners, and to tune its horizontal convergence. Each TV model is a profile file, so other sets can be added. The project is open source, with a no-hardware mode for trying the interface.</p>"
+      "html": "<h3>Shared with the CRT community</h3><p class=\"ta-l\">With it I fixed my XBR800's tilt, side bulge and corners and tuned its convergence without the guesswork. People who collect and restore these TVs face the same menus, so I made the software open source. Each TV model is a small profile file that others can add, and a no-hardware mode lets anyone try the interface before they buy an infrared blaster.</p>"
+    },
+    {
+      "type": "image",
+      "name": "before-after",
+      "width": 1820,
+      "height": 556,
+      "maxWidth": 1200,
+      "alt": "Tilt correction checked with a true-circle test pattern: before, the grid leans and the circle is lopsided; after, both are level and round"
     }
   ]
 }
