@@ -3,7 +3,7 @@
   "pageTitle": "TV Geometry | Mitchell Vizensky",
   "slug": "crt-geometry",
   "order": 0.55,
-  "description": "<p>Software that makes the hidden service menu of an old Sony CRT easy to use. I built it to bring the picture of a rare 40-inch Sony back into shape, and shared it with the CRT community that keeps these TVs alive.</p>",
+  "description": "<p><strong>Problem:</strong> old Sony CRTs hide their picture geometry in a secret service menu that's nearly impossible to adjust by hand with the remote. <strong>Solution:</strong> a phone app that shows every setting as a picture, suggests the fix for what's wrong, and saves it safely over infrared.</p>",
   "meta": {
     "date": "2026",
     "fields": [
@@ -34,15 +34,11 @@
     },
     {
       "type": "text",
-      "html": "<h3>A holy grail with a crooked picture</h3><p class=\"ta-l\">The Sony KV-40XBR800 is the largest CRT TV Sony ever made: a 40-inch flat-screen Trinitron that weighs close to 300 pounds and is rarely found in working order. For retro games it's a holy grail of televisions. Like many of the flat-faced Trinitrons, though, mine came with a picture that needed work: bowed sides, a tilt, corners that bent in, and colors that didn't quite line up at the edges.</p><p class=\"ta-l\">Preserving these sets matters to me. Nobody makes them anymore, and every one that gets fixed instead of thrown away keeps a piece of how these games were meant to look.</p>"
+      "html": "<h3>The problem</h3><p class=\"ta-l\">The Sony KV-40XBR800 is the largest CRT TV Sony ever made: a 40-inch flat-screen Trinitron that weighs close to 300 pounds and is rarely found in working order, a true holy grail for retro gaming. Like many flat-faced Trinitrons, mine had a picture with bowed sides, a tilt, bent corners and colors that didn't line up at the edges.</p><p class=\"ta-l\">The only fix is a secret service menu opened with a key combination on the Sony remote. It's dozens of pages of cryptic abbreviations like HPOS, VPIN and UCP, each just a number, with no description. You change one value at a time, walk back to see what moved, and guess again. Some settings work backwards, and if the save isn't pressed exactly right, all of it is lost when the TV turns off. Most owners never try, and these rare sets keep a crooked picture or get thrown away.</p>"
     },
     {
       "type": "text",
-      "html": "<h3>Why the normal way is so hard</h3><p class=\"ta-l\">The fix lives in a secret service menu that only opens with a key combination on the original Sony remote. Inside are dozens of pages of cryptic abbreviations like HPOS, VPIN and UCP, each just a number. You change one value with the remote, walk back to see what moved, and guess again. There's no description of what anything does, some settings work backwards, and if the save isn't pressed in exactly the right way, an evening of adjustments disappears when the TV turns off.</p>"
-    },
-    {
-      "type": "text",
-      "html": "<h3>What the software does</h3><ul class=\"ta-l\"><li><strong>Pictures, not abbreviations.</strong> Every setting is a card with a drawing of what lower and higher do, and a quick check to catch the ones that run backwards on a given set.</li><li><strong>Show it what's wrong.</strong> Drag an outline until it matches the picture on the TV, and the software works out which settings fix that shape, with buttons to apply one change or all of them.</li><li><strong>From the couch.</strong> It opens on a phone and sends the remote's own signals through a small infrared blaster, so I can adjust while watching the screen.</li><li><strong>Hard to break.</strong> It confirms which page the TV is really on before changing anything, refuses settings that must never change, saves with the exact timing the set needs and then checks the save stuck.</li></ul>"
+      "html": "<h3>The solution</h3><p class=\"ta-l\">TV Geometry makes the service menu easy and safe to use, from a phone, standing at the TV:</p><ul class=\"ta-l\"><li><strong>Pictures, not abbreviations.</strong> Every setting is a card with a drawing of what lower and higher do, and a quick check to catch the ones that run backwards on a given set.</li><li><strong>Show it what's wrong.</strong> Drag an outline until it matches the picture on the TV, and the software works out which settings fix that shape, with buttons to apply one change or all of them.</li><li><strong>From the couch.</strong> It opens on a phone and sends the remote's own signals through a small infrared blaster, so I can adjust while watching the screen.</li><li><strong>Hard to break.</strong> It confirms which page the TV is really on before changing anything, refuses settings that must never change, saves with the exact timing the set needs and then checks the save stuck.</li></ul>"
     },
     {
       "type": "image",
@@ -62,7 +58,7 @@
     },
     {
       "type": "text",
-      "html": "<h3>Shared with the CRT community</h3><p class=\"ta-l\">With it I fixed my XBR800's tilt, side bulge and corners and tuned its convergence without the guesswork. People who collect and restore these TVs face the same menus, so I made the software open source. Each TV model is a small profile file that others can add, and a no-hardware mode lets anyone try the interface before they buy an infrared blaster.</p>"
+      "html": "<h3>The result</h3><p class=\"ta-l\">A straight, centered, full picture: I fixed my XBR800's tilt, side bulge and corners and tuned its convergence without the guesswork (photos at the top). Preserving these TVs matters to me; nobody makes them anymore, and every one that gets fixed instead of thrown away keeps a piece of how these games were meant to look.</p><p class=\"ta-l\">So I shared it with the CRT community that collects and restores these sets. It's open source, each TV model is a small profile file others can add, and a no-hardware mode lets anyone try it before buying an infrared blaster.</p>"
     },
     {
       "type": "image",
