@@ -1,0 +1,136 @@
+{
+  "title": "CELL",
+  "pageTitle": "CELL | Mitchell Vizensky",
+  "slug": "cell",
+  "order": 0.52,
+  "description": "<p><strong>Problem:</strong> a MiSTer FPGA plays almost every classic console perfectly, but its menu is a list of folders and file names, made for a keyboard, not a couch. <strong>Solution:</strong> CELL, a launcher I designed and built that turns it into a living-room console for a CRT: games with box art, movies, TV and music, all from the SD card, all with a controller.</p>",
+  "meta": {
+    "date": "2026",
+    "fields": [
+      "Product design",
+      "Development",
+      "TV UI"
+    ]
+  },
+  "card": {
+    "image": "cover",
+    "line": "2026 · Build · MiSTer launcher for CRT TVs"
+  },
+  "links": [
+    {
+      "label": "View on GitHub",
+      "href": "https://github.com/hotdog-face/cell"
+    }
+  ],
+  "background": "#121214",
+  "dark": true,
+  "modules": [
+    {
+      "type": "video",
+      "name": "browse",
+      "width": 1280,
+      "height": 960,
+      "label": "Browsing CELL with a controller: Continue, Favorites, the shelf list, then Movies, TV and Music"
+    },
+    {
+      "type": "text",
+      "html": "<h3>The problem</h3><p class=\"ta-l\">My office TV is a 40-inch Sony CRT, and the MiSTer behind it can play over a thousand games from NES to PlayStation exactly as they looked. But getting to a game meant scrolling folders of file names in a tiny menu. Movies and music needed other boxes, other remotes and a working network. It was a great machine that wasn't easy to just pick up and play.</p>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>The solution</h3><p class=\"ta-l\">CELL replaces that menu with a home screen made for the couch and the tube. It boots straight in, runs on the MiSTer's own Linux side, and draws a 240-line picture made to look sharp on a CRT, with chrome titles over a slow, colored fog.</p><ul class=\"ta-l\"><li><strong>Games you'll actually play.</strong> Shelves for Continue, Favorites, each system, genres and series, with box art and a gameplay clip in the big frame. I curated the library from 1,107 games to the 841 that rate well.</li><li><strong>Help choosing.</strong> \"More like\" suggests games similar to the last one you played, Surprise me picks a good one at random, and a shelf list jumps anywhere.</li><li><strong>Movies, TV and music offline.</strong> 180 movies, 27 shows and 104 albums play straight from the SD card, with real covers, resume, continue watching, watched marks and the next episode starting by itself.</li><li><strong>Made for a controller.</strong> Button names follow the pad you're holding, holding left or right jumps by letter, and anything you'll never use can be hidden.</li></ul>"
+    },
+    {
+      "type": "grid",
+      "items": [
+        {
+          "kind": "image",
+          "name": "games",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "Games: Ghouls'n Ghosts on the Continue shelf, with its box art over gameplay in the big frame"
+        },
+        {
+          "kind": "image",
+          "name": "more-like",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "More like Ghouls'n Ghosts: The Revenge of Shinobi, Shinobi III, Shadow Dancer and Castlevania Bloodlines"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "items": [
+        {
+          "kind": "image",
+          "name": "shelves",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "The shelf list over the Games page: Nintendo 64, PlayStation, Sega CD, 32X, Neo Geo and more, with how many games each holds"
+        },
+        {
+          "kind": "image",
+          "name": "movies",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "Movies: Tangled, with its runtime, synopsis and the movie shelf below"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "items": [
+        {
+          "kind": "image",
+          "name": "tv",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "TV: Adventure Time, with its episode list and a scroll bar"
+        },
+        {
+          "kind": "image",
+          "name": "music",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "Music: Abbey Road by The Beatles, playing from the SD card"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<h3>How it's built</h3><p class=\"ta-l\">CELL is written in C and draws every pixel itself into the MiSTer's framebuffer, at 640 by 240 for the CRT. A Python step on my Mac bakes the library into art, shelves and fonts sized for the screen. Video and music play through a small player that CELL controls, with its own pause screen. I designed it, tested it from the couch over many rounds, and built it with Claude Code.</p>"
+    },
+    {
+      "type": "grid",
+      "items": [
+        {
+          "kind": "image",
+          "name": "movie-shelves",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "The Movies shelf list: All A-Z, Newest, Oldest, Under 95 min, Shuffle and genres such as Family and Christmas"
+        },
+        {
+          "kind": "image",
+          "name": "settings",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "Settings: scanlines, screen position, sleep timer, controllers, pairing, library and hidden items"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<h3>The result</h3><p class=\"ta-l\">The MiSTer is now the easiest thing in the room to use: turn it on and pick up a controller. Everything is on the card, so nothing waits on the internet. I'm sharing CELL as open source for other MiSTer and CRT fans.</p>"
+    }
+  ]
+}
