@@ -157,7 +157,7 @@
   },
   {
    "type": "text",
-   "html": "<h3>Three channels that don't speak English</h3><p class=\"ta-l\">In December I added MTV K, TV JAPAN and TV JAPAN KIDS: K-pop videos, Japanese variety shows and Japanese kids' programming. The box has one rule for language: English audio, or English subtitles burned into the picture. So every one of these needed captions, about 2,300 videos in all.</p><ul class=\"ta-l\"><li><strong>Speech is translated straight to English.</strong> Whisper runs on the GPU worker, transcribes and translates each show, and the captions are burned into the picture, two lines at most.</li><li><strong>Songs need their own pipeline.</strong> Speech recognition hears a backing track as noise and invents words. For music, the vocals are separated from the track first, transcribed in Korean or Japanese, kept only where someone is actually singing, then translated by a language model running locally.</li><li><strong>A bad caption is worse than none.</strong> One runaway transcript filled the screen with &ldquo;Ha! Ha! Ha!&rdquo; over a BTS video. A cleanup pass now collapses repeats, caps every cue at two lines and translates any Korean or Japanese that slipped through.</li><li><strong>Captions have to survive the tube.</strong> A CRT hides the edges of the picture, and the first captions sat in that hidden band. Captioned videos now play slightly smaller and pinned to the top, which lifts the text into view, and new captions are placed inside the safe area to begin with.</li></ul>"
+   "html": "<h3>Three channels that don't speak English</h3><p class=\"ta-l\">In December I added MTV K, TV JAPAN and TV JAPAN KIDS: K-pop videos, Japanese variety shows and Japanese kids' programming. The box has one rule for language: English audio, or English subtitles burned into the picture. So every one of these needed captions, about 2,300 videos in all.</p><ul class=\"ta-l\"><li><strong>Speech is translated straight to English.</strong> Whisper runs on the GPU worker, transcribes and translates each show, and the captions are burned into the picture.</li><li><strong>Songs get their own pipeline.</strong> Speech recognition hears a backing track as noise and invents words. For music, the vocals are separated from the track first, transcribed in Korean or Japanese, kept only where someone is actually singing, then translated by a language model running locally.</li><li><strong>Captions written for a TV, not a transcript.</strong> Every cue is two lines at most, repeated chorus lines collapse into one, and any Korean or Japanese left over is translated, so the text reads at a glance from the couch.</li><li><strong>Designed for the tube's safe area.</strong> A CRT hides the edges of the picture, so captions sit inside the title-safe area, the margin broadcast graphics have always used. On captioned videos the player draws the picture slightly smaller and pinned to the top, which keeps the text clear of the edge without shrinking it.</li></ul>"
   },
   {
    "type": "grid",
@@ -179,6 +179,14 @@
      "alt": "TV JAPAN KIDS: NHK's Pythagora Switch with English captions translated from the Japanese"
     }
    ]
+  },
+  {
+   "type": "image",
+   "name": "caption-lift",
+   "width": 1600,
+   "height": 600,
+   "maxWidth": 1200,
+   "alt": "The shaded band is what a CRT hides. Left: captions at the very bottom of the frame fall into it. Right: drawn inside the safe area, both lines read clearly"
   },
   {
    "type": "text",
@@ -204,26 +212,6 @@
      "alt": "MTV K: the same card style on TWICE's Likey, raised to clear the captions"
     }
    ]
-  },
-  {
-   "type": "text",
-   "html": "<h3>The couch is the bug tracker</h3><p class=\"ta-l\">Holding SELECT on the remote marks whatever is on screen as wrong. The box saves a screenshot and what was playing, and every working session starts with that list. The rule hasn't changed since November: fix the one case, then find every case like it.</p><ul class=\"ta-l\"><li><strong>&ldquo;The captions fall off the bottom of the screen.&rdquo;</strong> 2,590 captioned videos were lifted into view in one change, and the caption pipeline was fixed so new ones can't land there.</li><li><strong>&ldquo;The kids' songs are too wide, things are cut off.&rdquo;</strong> 137 of the 163 songs on the kids' music channel were widescreen videos cropped to fill the screen. I matched the originals by title and length, or by comparing the pictures frame by frame where the copies had been trimmed, and 110 were replaced overnight with letterboxed copies that show the whole picture.</li><li><strong>&ldquo;Home Improvement looks stretched.&rdquo;</strong> All 75 episodes were restored to their real proportions.</li></ul>"
-  },
-  {
-   "type": "image",
-   "name": "caption-lift",
-   "width": 1600,
-   "height": 600,
-   "maxWidth": 1200,
-   "alt": "Before and after: the shaded band is what the CRT hides. The first captions sat inside it; lifted, both lines clear it"
-  },
-  {
-   "type": "image",
-   "name": "kids-letterbox",
-   "width": 1600,
-   "height": 600,
-   "maxWidth": 1200,
-   "alt": "Before and after on the kids' music channel: the cropped copy cuts off both sides of the picture; the replacement is letterboxed and shows all of it"
   },
   {
    "type": "image",
