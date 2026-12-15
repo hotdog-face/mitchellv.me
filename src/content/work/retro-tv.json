@@ -78,7 +78,7 @@
    "type": "image",
    "name": "ad-break",
    "width": 1600,
-   "height": 480,
+   "height": 564,
    "maxWidth": 1200,
    "alt": "One era-matched break: Dexter's Laboratory, then a 2000 ad for WWF SmackDown! 2, then a Cartoon Network bumper"
   },
@@ -102,9 +102,9 @@
    "type": "image",
    "name": "tape-slots",
    "width": 1600,
-   "height": 480,
+   "height": 564,
    "maxWidth": 1200,
-   "alt": "As-aired tapes in their real slots: Family Guy on a 2004 Adult Swim tape at 11 PM Sunday, Hey Arnold! on a 2001 Nickelodeon tape at 3 PM on weekdays, and Ed, Edd n Eddy on a 2004 Cartoon Network tape at 3 PM Wednesday and Friday"
+   "alt": "As-aired tapes in their real slots: Adult Swim 2004 on Sunday at 11 PM, Nickelodeon 2001 on weekdays at 3 PM, Cartoon Network 2004 on Wednesday and Friday at 3 PM"
   },
   {
    "type": "text",
@@ -142,15 +142,15 @@
      "kind": "image",
      "name": "mtvk-captions",
      "width": 1280,
-     "height": 960,
+     "height": 821,
      "ratio": 1.3333,
-     "alt": "MTV K: TWICE's Likey with its Korean lyrics translated and burned in as English captions"
+     "alt": "MTV K: TWICE's Fancy, the Korean lyric translated and burned in under the picture"
     },
     {
      "kind": "image",
      "name": "tvjk-captions",
      "width": 1280,
-     "height": 960,
+     "height": 821,
      "ratio": 1.3333,
      "alt": "TV JAPAN KIDS: NHK's Pythagora Switch with English captions translated from the Japanese"
     }
@@ -159,10 +159,10 @@
   {
    "type": "image",
    "name": "caption-lift",
-   "width": 1600,
-   "height": 600,
+   "width": 1616,
+   "height": 720,
    "maxWidth": 1200,
-   "alt": "The shaded band is what a CRT hides. Left: captions at the very bottom of the frame fall into it. Right: drawn inside the safe area, both lines read clearly"
+   "alt": "The same frame twice. Left: a caption at the bottom of the frame falls into the band a CRT hides. Right: drawn inside the safe area, it reads clearly"
   },
   {
    "type": "text",
@@ -185,7 +185,7 @@
      "width": 1280,
      "height": 960,
      "ratio": 1.3333,
-     "alt": "MTV K: the same card style on TWICE's Likey, raised to clear the captions"
+     "alt": "MTV K: the artist card on the opening shot of TWICE's Fancy"
     }
    ]
   },
@@ -194,25 +194,12 @@
    "html": "<h3>The result</h3><p class=\"ta-l\">The box has run unattended since August: about 19,500 episodes, films and music videos, 6,900 period commercials and 10,400 bumpers. It schedules, backs up and checks itself every night. My family turns it on like a TV.</p>"
   },
   {
-   "type": "grid",
-   "items": [
-    {
-     "kind": "image",
-     "name": "tonight-card",
-     "width": 1280,
-     "height": 960,
-     "ratio": 1.3333,
-     "alt": "A Tonight card showing what's coming up this evening"
-    },
-    {
-     "kind": "image",
-     "name": "standby-card",
-     "width": 1280,
-     "height": 960,
-     "ratio": 1.3333,
-     "alt": "The standby card, styled like a set-top box from the early 2000s"
-    }
-   ]
+   "type": "image",
+   "name": "standby-card",
+   "width": 1280,
+   "height": 960,
+   "maxWidth": 900,
+   "alt": "The standby card, styled like a set-top box from the early 2000s"
   },
   {
    "type": "text",
