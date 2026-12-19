@@ -178,7 +178,7 @@
     },
     {
       "type": "text",
-      "html": "<h3>A jukebox on the sound chip</h3><p class=\"ta-l\">The Jukebox plays songs arranged for the Mega Drive's own FM synth and PSG, the chips its games use, grouped into discs by artist and genre with album art, a level meter and what's next. Full-motion video plays from the card too, with a Play All that runs a whole set of clips back to back.</p>"
+      "html": "<h3>A jukebox on the sound chip</h3><p class=\"ta-l\">The Jukebox plays songs arranged for the Mega Drive's own FM synth and PSG, the chips its games use, grouped into discs by artist and genre with album art, a level meter and what's next.</p>"
     },
     {
       "type": "video",
@@ -187,6 +187,18 @@
       "height": 672,
       "label": "The Jukebox playing All the Small Things with the album cover, progress and a level meter",
       "maxWidth": 900
+    },
+    {
+      "type": "text",
+      "html": "<h3>Video, streamed from the card</h3><p class=\"ta-l\">The Mega Drive was never meant to play video. A cartridge holds at most 4 MB, under half a minute at this quality. So the player streams it: each video is a small 2 MB launcher plus a file on the SD card, and while the picture is being drawn, the player has the EverDrive read the next 16 KB from the card into a ring of 128 KB pages in cartridge memory, staying several pages ahead. A video can be as long as the card has room for.</p><p class=\"ta-l\">Each frame sends only the 8 by 8 tiles that changed, straight into video memory, with palettes rebuilt for every scene. The sound is 8-bit samples on the Z80, timed from the same crystal as the picture, so it never drifts out of sync. START pauses on a card with the time and a progress bar, left and right jump 10 seconds like on YouTube, holding them scrubs, and Play All runs a whole set of videos back to back. Anyone can add their own: one command on a computer turns any video file into a Mega Drive video.</p>"
+    },
+    {
+      "type": "video",
+      "name": "video",
+      "width": 960,
+      "height": 720,
+      "label": "Sonic Mania's opening animation playing on the Mega Drive: the title card, playback, then the pause card with the time and a progress bar",
+      "maxWidth": 1000
     },
     {
       "type": "text",
