@@ -16,6 +16,12 @@
     "image": "cover",
     "line": "2026 · Build · Mega Drive menu for a CRT"
   },
+  "links": [
+    {
+      "label": "Tip jar (Ko-fi)",
+      "href": "https://ko-fi.com/Y4G62AHO0A"
+    }
+  ],
   "background": "#f4f1ea",
   "dark": false,
   "modules": [
