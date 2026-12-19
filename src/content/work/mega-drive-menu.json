@@ -87,8 +87,8 @@
           "name": "star",
           "width": 960,
           "height": 672,
-          "ratio": 2.0,
-          "label": "Pressing C on Contra - Hard Corps: sparkles burst and a star settles beside the name, shown at quarter speed"
+          "ratio": 1.4286,
+          "label": "Pressing C on Contra - Hard Corps: sparkles burst and a star settles beside the name, slowed down for the burst"
         }
       ]
     },
@@ -101,14 +101,14 @@
       "name": "saver",
       "width": 960,
       "height": 672,
-      "label": "The screensaver: full-screen illustrations for Contra Hard Corps, Sonic the Hedgehog 2 and Comix Zone, with a ripple between them",
+      "label": "The screensaver: full-screen illustrations for Streets of Rage 2, Comix Zone and Vectorman 2, with a ripple between them",
       "maxWidth": 1000
     },
     {
       "type": "image",
       "name": "illustrations",
-      "width": 2016,
-      "height": 672,
+      "width": 2688,
+      "height": 896,
       "alt": "Twelve of the illustrations as the console shows them: Sonic 2, Gunstar Heroes, Shinobi III, Ecco the Dolphin, Alien Soldier, Rocket Knight Adventures, Comix Zone, Beyond Oasis, Ristar, Earthworm Jim, Landstalker and Strider"
     },
     {
@@ -166,14 +166,14 @@
     },
     {
       "type": "text",
-      "html": "<h3>Save states you pick by picture</h3><p class=\"ta-l\">I wanted to finally beat games that never let you save: Contra Hard Corps, Shinobi III, the hard ones. The EverDrive can already save a state with a button combo, but loading one means a menu of slot numbers. A slot number doesn't tell you where you were.</p><p class=\"ta-l\">So when a game has saves, pressing A shows them first, newest first, each as a small picture of the screen you saved on. The menu draws that picture itself from the save file: the game's tiles, scroll, sprites and colors, scaled to half size on a 7.6 MHz processor, a row at a time so it wipes in. Left and right flip between saves, C shows one full screen, and the last card starts a new game. Pick one and the menu puts it in the quick-load slot, so START and B in the game takes you straight there. Nothing is overwritten: the save it replaces moves to a free slot.</p><p class=\"ta-l\"><em>This screen works in the emulator and is still being finished for the real cart, so it isn't in the first download yet. Saving and loading with START + A and START + B already work.</em></p>"
+      "html": "<h3>Save states you pick by picture</h3><p class=\"ta-l\">I wanted to finally beat games that never let you save: Contra Hard Corps, Shinobi III, the hard ones. The EverDrive can already save a state with a button combo, but loading one means a menu of slot numbers. A slot number doesn't tell you where you were.</p><p class=\"ta-l\">So when a game has saves, pressing A shows them first, newest first, each as a small picture of the screen you saved on. The menu draws that picture itself from the save file: the game's tiles, scroll, sprites and colors, scaled to half size on a 7.6 MHz processor, a row at a time so it wipes in. Left and right flip between saves, C shows one full screen, and the last card starts a new game. Pick one and the menu puts it in the quick-load slot, so START and B in the game takes you straight there. Nothing is overwritten: the save it replaces moves to a free slot.</p><p class=\"ta-l\"><em>This screen now runs on the real cart. It will be in the download after a little more play-testing. Saving and loading with START + A and START + B already work.</em></p>"
     },
     {
       "type": "video",
       "name": "resume",
       "width": 960,
       "height": 672,
-      "label": "The Resume screen for Shinobi III: save pictures wipe in, flipping between saves, then the New Game card",
+      "label": "The Resume screen for Battle Mania Daiginjou: three saves wipe in one at a time, newest first, then the New Game card",
       "maxWidth": 1000
     },
     {
@@ -190,15 +190,7 @@
     },
     {
       "type": "text",
-      "html": "<h3>Designed inside the hardware's limits</h3><p class=\"ta-l\">Everything on screen is built from 8 by 8 tiles in four 16-color palettes. A full-screen picture can't hold more than 450 unique tiles, or it collides with the next one streaming in, so a tool on my Mac bakes every box and screenshot to fit. Art, folder lists and the attract-mode list are prepared ahead of time and streamed from the SD card while you browse, so moving through 800 games never waits on a slow folder read. The menu itself is 256 KB with about 1.5 KB to spare.</p>"
-    },
-    {
-      "type": "text",
-      "html": "<h3>Tested on the couch</h3><p class=\"ta-l\">I designed it and built it with Claude Code, one build at a time on the real console and a Sony CRT, with a phone camera pointed at the TV so every change could be checked on the tube. My playtest notes drove the work: art that garbled when scrolling fast, a white flash on the selected row, games that wouldn't start, a loading screen that never showed progress, songs that sounded wrong until they were rebuilt from MIDI. Each one was fixed and played again.</p>"
-    },
-    {
-      "type": "text",
-      "html": "<h3>The result</h3><p class=\"ta-l\">The Mega Drive is now the console I reach for: turn it on, see the box art, pick something, and if it's a hard one, come back to exactly where I was.</p>"
+      "html": "<h3>Designed inside the hardware's limits</h3><p class=\"ta-l\">Everything on screen is built from 8 by 8 tiles in four 16-color palettes. A full-screen picture can't hold more than 450 unique tiles, or it collides with the next one streaming in, so a tool on my Mac bakes every box and screenshot to fit. Art, folder lists and the attract-mode list are prepared ahead of time and streamed from the SD card while you browse, so moving through 800 games never waits on a slow folder read. The menu itself is 256 KB with about 1.5 KB to spare.</p><h3>Tested on the couch</h3><p class=\"ta-l\">I designed it and built it with Claude Code, one build at a time on the real console and a Sony CRT, with a phone camera pointed at the TV so every change could be checked on the tube. My playtest notes drove the work: art that garbled when scrolling fast, a white flash on the selected row, games that wouldn't start, a loading screen that never showed progress, songs that sounded wrong until they were rebuilt from MIDI. Each one was fixed and played again.</p><h3>The result</h3><p class=\"ta-l\">The Mega Drive is now the console I reach for: turn it on, see the box art, pick something, and if it's a hard one, come back to exactly where I was.</p>"
     }
   ]
 }
