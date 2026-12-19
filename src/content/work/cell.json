@@ -28,23 +28,37 @@
     },
     {
       "type": "text",
-      "html": "<h3>The problem</h3><p class=\"ta-l\">My office TV is a 40-inch Sony CRT, and the MiSTer behind it can play over a thousand games from NES to PlayStation exactly as they looked. But getting to a game meant scrolling folders of file names in a tiny menu. Movies and music needed other boxes, other remotes and a working network. It was a great machine that wasn't easy to just pick up and play.</p>"
+      "html": "<h3>The problem</h3><p class=\"ta-l\">My office TV is a 40-inch Sony CRT, and the MiSTer behind it can play over a thousand games from NES to PlayStation exactly as they looked. But the menu it comes with is made for setting it up, not for playing: small blocky text in a box, a list of system names, then folders of file names, read off a tiny window across the room. You have to already know which system a game was on and what its file is called. There's no box art, nothing to suggest what to play, and nothing a kid or a visiting friend could pick up without help. Movies and music needed other boxes, other remotes and a working network. Drag the slider to compare the stock menu with CELL.</p>"
+    },
+    {
+      "type": "compare",
+      "before": {
+        "name": "before",
+        "width": 1280,
+        "height": 960,
+        "alt": "The MiSTer's stock menu: a small box of blocky text listing system names (Astrocade, Atari2600, ColecoVision, Gameboy, Genesis, NES, SNES, TurboGrafx16) over a game"
+      },
+      "after": {
+        "name": "games",
+        "width": 1280,
+        "height": 960,
+        "alt": "CELL's Games page: Ghouls'n Ghosts on the Continue shelf, with its box art over gameplay in the big frame"
+      },
+      "beforeLabel": "Stock MiSTer menu",
+      "afterLabel": "CELL",
+      "maxWidth": 1000
     },
     {
       "type": "text",
-      "html": "<h3>The solution</h3><p class=\"ta-l\">CELL replaces that menu with a home screen made for the couch and the tube. It boots straight in, runs on the MiSTer's own Linux side, and draws a 240-line picture made to look sharp on a CRT, with chrome titles over a slow, colored fog.</p><ul class=\"ta-l\"><li><strong>Games you'll actually play.</strong> Shelves for Continue, Favorites, each system, genres and series, with box art and a gameplay clip in the big frame. I curated the library from 1,107 games to the 841 that rate well.</li><li><strong>Help choosing.</strong> \"More like\" suggests games similar to the last one you played, Surprise me picks a good one at random, and a shelf list jumps anywhere.</li><li><strong>Movies, TV and music offline.</strong> 180 movies, 27 shows and 104 albums play straight from the SD card, with real covers, resume, continue watching, watched marks and the next episode starting by itself.</li><li><strong>Made for a controller.</strong> Button names follow the pad you're holding, holding left or right jumps by letter, and anything you'll never use can be hidden.</li></ul>"
+      "html": "<p class=\"ta-l\"><small>Stock menu screenshot: Dennis Farrell, <a href=\"https://www.somethingawful.com/video-game-article/mister-fpga-core/\">MiSTer FPGA - Tinker, Tailor, Solder, Sprite</a>, Something Awful.</small></p>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>The solution</h3><p class=\"ta-l\">CELL replaces that menu with a home screen made for the couch and the tube, designed so that anyone in the house can use it, from a five-year-old to a grandparent who has never heard of an FPGA. It boots straight in, runs on the MiSTer's own Linux side, and draws a picture made to look sharp on a CRT, with chrome titles over a slow, colored fog. You browse games the way you'd browse a shelf: by the box, not the file name.</p><ul class=\"ta-l\"><li><strong>See it before you pick it.</strong> Every game has its box art and a gameplay clip playing in the big frame, so you can tell at a glance what it is and whether it's your kind of thing. I curated the library from 1,107 games to the 841 that rate well, so there's nothing to wade through.</li><li><strong>Discovery built in.</strong> \"More like\" suggests games similar to the last one you played, Surprise me picks a good one at random, and shelves for genres and series surface games you'd never have found in a folder.</li><li><strong>Convenience first.</strong> Continue puts the last game you played right at the front, Favorites keeps the ones you love one press away, and a shelf list jumps anywhere in the library.</li><li><strong>Movies, TV and music offline.</strong> 180 movies, 27 shows and 104 albums play straight from the SD card, with real covers, resume, continue watching, watched marks and the next episode starting by itself.</li><li><strong>Made for a controller or the TV remote.</strong> Button names follow the pad you're holding, the TV remote works too, holding left or right jumps by letter, and anything you'll never use can be hidden.</li></ul>"
     },
     {
       "type": "grid",
       "items": [
-        {
-          "kind": "image",
-          "name": "games",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "Games: Ghouls'n Ghosts on the Continue shelf, with its box art over gameplay in the big frame"
-        },
         {
           "kind": "image",
           "name": "more-like",
@@ -52,12 +66,7 @@
           "height": 960,
           "ratio": 1.3333,
           "alt": "More like Ghouls'n Ghosts: The Revenge of Shinobi, Shinobi III, Shadow Dancer and Castlevania Bloodlines"
-        }
-      ]
-    },
-    {
-      "type": "grid",
-      "items": [
+        },
         {
           "kind": "image",
           "name": "shelves",
@@ -65,7 +74,12 @@
           "height": 960,
           "ratio": 1.3333,
           "alt": "The shelf list over the Games page: Nintendo 64, PlayStation, Sega CD, 32X, Neo Geo and more, with how many games each holds"
-        },
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "items": [
         {
           "kind": "image",
           "name": "movies",
@@ -73,12 +87,7 @@
           "height": 960,
           "ratio": 1.3333,
           "alt": "Movies: Tangled, with its runtime, synopsis and the movie shelf below"
-        }
-      ]
-    },
-    {
-      "type": "grid",
-      "items": [
+        },
         {
           "kind": "image",
           "name": "tv",
@@ -86,7 +95,12 @@
           "height": 960,
           "ratio": 1.3333,
           "alt": "TV: Adventure Time, with its episode list and a scroll bar"
-        },
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "items": [
         {
           "kind": "image",
           "name": "music",
@@ -94,16 +108,7 @@
           "height": 960,
           "ratio": 1.3333,
           "alt": "Music: Abbey Road by The Beatles, playing from the SD card"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "html": "<h3>How it's built</h3><p class=\"ta-l\">CELL is written in C and draws every pixel itself into the MiSTer's framebuffer, at 640 by 240 for the CRT. A Python step on my Mac bakes the library into art, shelves and fonts sized for the screen. Video and music play through a small player that CELL controls, with its own pause screen. I designed it, tested it from the couch over many rounds, and built it with Claude Code.</p>"
-    },
-    {
-      "type": "grid",
-      "items": [
+        },
         {
           "kind": "image",
           "name": "movie-shelves",
@@ -111,16 +116,24 @@
           "height": 960,
           "ratio": 1.3333,
           "alt": "The Movies shelf list: All A-Z, Newest, Oldest, Under 95 min, Shuffle and genres such as Family and Christmas"
-        },
-        {
-          "kind": "image",
-          "name": "settings",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "Settings: scanlines, screen position, sleep timer, controllers, pairing, library and hidden items"
         }
       ]
+    },
+    {
+      "type": "text",
+      "html": "<h3>Designed to feel good to use</h3><p class=\"ta-l\">A menu you see every time you turn the TV on should be a pleasure, not a chore. Every screen in CELL has one clear focus and big, readable type that holds up on a CRT from across the room. Art fades in rather than popping, the focused game gets a single soft ring, and movies start with a calm Now Playing card instead of a jump cut. The hints at the bottom always name the buttons on the controller or remote you're holding, so nobody has to ask which button does what. It stays quiet too: menu sounds are off unless you want them.</p>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>How it's built</h3><p class=\"ta-l\">CELL is written in C and draws every pixel itself into the MiSTer's framebuffer, at 640 by 240 for the CRT. A Python step on my Mac bakes the library into art, shelves and fonts sized for the screen. Video and music play through a small player that CELL controls, with its own pause screen. I designed it, tested it from the couch over many rounds, and built it with Claude Code.</p>"
+    },
+    {
+      "type": "image",
+      "name": "settings",
+      "width": 1280,
+      "height": 960,
+      "alt": "Settings: scanlines, screen position, sleep timer, controllers, pairing, library and hidden items",
+      "maxWidth": 1000
     },
     {
       "type": "text",
