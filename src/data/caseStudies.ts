@@ -145,11 +145,12 @@ export const caseStudies: CaseStudy[] = [
 ];
 
 /** Builds: side projects I design and build myself, in the order shown. */
-export const lab = ['/work/wiizard', '/work/vitaos', '/work/prism', '/work/living-room-music', '/work/classic-mac', '/work/mr2-dash', '/work/gameplay-spotlight', '/work/n64-240p-menu', '/work/hollowtide-experiments', '/work/vita-agent-bridge', '/work/retro-tv', '/work/cell', '/work/crt-geometry', '/work/crt-stands'];
+export const lab = ['/work/mega-drive-menu', '/work/wiizard', '/work/vitaos', '/work/prism', '/work/living-room-music', '/work/classic-mac', '/work/mr2-dash', '/work/gameplay-spotlight', '/work/n64-240p-menu', '/work/hollowtide-experiments', '/work/vita-agent-bridge', '/work/retro-tv', '/work/cell', '/work/crt-geometry', '/work/crt-stands'];
 
 // What each build shows about my UX work (one line on its Builds card), and which ones are
 // console and living-room interfaces: built for a controller or a remote and read from the couch.
 export const labAngle: Record<string, { angle: string; tv?: boolean }> = {
+  'mega-drive-menu': { angle: 'Choosing a game by its box, and resuming a save by its picture', tv: true },
   wiizard: { angle: 'Kid-proof design: anyone can walk up and play', tv: true },
   vitaos: { angle: 'A console-grade home screen for a handheld', tv: true },
   prism: { angle: 'Console habits on a PC: one button always gets you home', tv: true },

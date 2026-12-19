@@ -1,0 +1,159 @@
+{
+  "title": "Mega Drive Visual Menu",
+  "pageTitle": "Mega Drive Visual Menu - A box-art front end for the Mega EverDrive, on a CRT | Mitchell Vizensky",
+  "slug": "mega-drive-menu",
+  "order": 0.51,
+  "description": "<p><strong>Problem:</strong> the Mega EverDrive plays every Mega Drive and Genesis game from one SD card, but its menu is a blue list of file names. <strong>Solution:</strong> a visual menu I designed and built that runs on the console itself: box art and gameplay for 800 games, four themes, a jukebox, full-motion video and save states you pick by picture.</p>",
+  "meta": {
+    "date": "2026",
+    "fields": [
+      "UX/UI",
+      "Development",
+      "Console UI"
+    ]
+  },
+  "card": {
+    "image": "cover",
+    "line": "2026 · Build · Mega Drive menu for a CRT"
+  },
+  "background": "#f4f1ea",
+  "dark": false,
+  "modules": [
+    {
+      "type": "image",
+      "name": "cover",
+      "width": 1280,
+      "height": 960,
+      "alt": "The Mega Drive JP theme: Shinobi III's Genesis box art on a white page with red and green slashes from the 1988 Mega Drive logo, and the Platformers list on the right",
+      "maxWidth": 1000
+    },
+    {
+      "type": "text",
+      "html": "<h3>The problem</h3><p class=\"ta-l\">A Mega EverDrive Pro is a cartridge that holds a whole library on an SD card. Mine has about 800 games on it, plus Sega CD discs, homebrew and music. The menu it comes with is made for finding a file, not for choosing a game: folder names and ROM file names, white on blue, one screen at a time. On a CRT across the room it was hard to read, and it gave no help with the real question, which is what to play tonight.</p>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>The solution</h3><p class=\"ta-l\">I replaced the front end with a visual menu that runs on the Mega Drive's own 68000, in its own graphics chip's terms: 64 colors at a time, 8 by 8 tiles, 64 KB of RAM. It starts the moment the console turns on and keeps the EverDrive's own system underneath, so every game still starts the way it always did.</p><ul class=\"ta-l\"><li><strong>See the game before you pick it.</strong> Box art, a gameplay screen and the developer and year for every game, drawn in the console's own colors.</li><li><strong>Help choosing.</strong> Surprise me, Top rated, Two-player games and Unplayed gems sit above the folders, and a Continue row brings back the last game you played.</li><li><strong>Four themes.</strong> One library, four looks, each with its own type, layout and loading screen.</li><li><strong>More than games.</strong> A jukebox of songs arranged for the console's FM sound chip, and full-motion video played from the card.</li><li><strong>Save states you can see.</strong> Pick up a hard game exactly where you left it, by picture.</li></ul>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>Mega Drive JP</h3><p class=\"ta-l\">My favorite of the four, and the one I use every day. It takes its graphic language from the 1988 Japanese Mega Drive logo: a white page, the red slash and green sunburst, italic type slanted like the MEGA DRIVE wordmark, and a red bar that follows the cursor. The box art is the hero. The rest steps back.</p>"
+    },
+    {
+      "type": "grid",
+      "items": [
+        {
+          "kind": "image",
+          "name": "library",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "The library in Mega Drive JP: Two-player games selected, with Streets of Rage 2's box art"
+        },
+        {
+          "kind": "image",
+          "name": "resume",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "The Resume screen in Mega Drive JP: a Shinobi III save shown as a picture of the level, labeled Before your last load, Dec 18, 8:40 PM"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<h3>Three more looks</h3><p class=\"ta-l\"><b>Broadcast</b> is a TV channel: gameplay fills the screen behind a list in a lime bar. <b>Shapes</b> borrows from early-90s Japanese game ads, one game at a time behind a big headline and a burst of color. <b>Sticker</b> is loud: halftone dots, a tilted box and a screenshot pinned beside it. A theme picker in Settings previews each one before you switch.</p>"
+    },
+    {
+      "type": "grid",
+      "items": [
+        {
+          "kind": "image",
+          "name": "broadcast",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "Broadcast theme: the library over a Rocket Knight Adventures level, Surprise me selected"
+        },
+        {
+          "kind": "image",
+          "name": "broadcast-game",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "Broadcast theme in the Sega CD folder: Lunar - The Silver Star over one of its cutscenes"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "items": [
+        {
+          "kind": "image",
+          "name": "shapes",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "Shapes theme: SURPRISE ME in big type, an orange burst and Rocket Knight Adventures' box"
+        },
+        {
+          "kind": "image",
+          "name": "sticker",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "Sticker theme: a tilted Rocket Knight Adventures box and a screenshot on pink halftone dots"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<h3>Save states you pick by picture</h3><p class=\"ta-l\">I wanted to finally beat games that never let you save: Contra Hard Corps, Shinobi III, the hard ones. The EverDrive can already save a state with a button combo, but loading one means a menu of slot numbers. A slot number doesn't tell you where you were.</p><p class=\"ta-l\">So when a game has saves, pressing A shows them first, newest first, each as a small picture of the screen you saved on. The menu draws that picture itself from the save file: the game's tiles, scroll, sprites and colors, scaled to half size on a 7.6 MHz processor, a row at a time so it wipes in. Left and right flip between saves, C shows one full screen, and the last card starts a new game. Pick one and the menu puts it in the quick-load slot, so START and B in the game takes you straight there. Nothing is overwritten: the save it replaces moves to a free slot.</p>"
+    },
+    {
+      "type": "grid",
+      "items": [
+        {
+          "kind": "image",
+          "name": "resume-full",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "A Contra Hard Corps save state shown full screen: the character select screen with the 1P ship"
+        },
+        {
+          "kind": "image",
+          "name": "resume-new",
+          "width": 1280,
+          "height": 960,
+          "ratio": 1.3333,
+          "alt": "The last card in Resume: NEW GAME, Start from the beginning"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<h3>A jukebox on the sound chip</h3><p class=\"ta-l\">The Jukebox plays songs arranged for the Mega Drive's own FM synth and PSG, the chips its games use, grouped into discs by artist and genre with album art, a level meter and what's next. Full-motion video plays from the card too, with a Play All that runs a whole set of clips back to back.</p>"
+    },
+    {
+      "type": "image",
+      "name": "jukebox",
+      "width": 1280,
+      "height": 960,
+      "alt": "The Jukebox playing All the Small Things by Blink-182, with the album cover, progress and a level meter",
+      "maxWidth": 900
+    },
+    {
+      "type": "text",
+      "html": "<h3>Designed inside the hardware's limits</h3><p class=\"ta-l\">Everything on screen is built from 8 by 8 tiles in four 16-color palettes. A full-screen picture can't hold more than 450 unique tiles, or it collides with the next one streaming in, so a tool on my Mac bakes every box and screenshot to fit. Art, folder lists and the attract-mode list are prepared ahead of time and streamed from the SD card while you browse, so moving through 800 games never waits on a slow folder read. The menu itself is 256 KB with about 1.5 KB to spare.</p>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>Tested on the couch</h3><p class=\"ta-l\">I designed it and built it with Claude Code, one build at a time on the real console and a Sony CRT, with a phone camera pointed at the TV so every change could be checked on the tube. My playtest notes drove the work: art that garbled when scrolling fast, a white flash on the selected row, games that wouldn't start, a loading screen that never showed progress, songs that sounded wrong until they were rebuilt from MIDI. Each one was fixed and played again.</p>"
+    },
+    {
+      "type": "text",
+      "html": "<h3>The result</h3><p class=\"ta-l\">The Mega Drive is now the console I reach for: turn it on, see the box art, pick something, and if it's a hard one, come back to exactly where I was.</p>"
+    }
+  ]
+}
