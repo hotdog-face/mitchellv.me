@@ -145,7 +145,7 @@ export const caseStudies: CaseStudy[] = [
 ];
 
 /** Builds: side projects I design and build myself, in the order shown. */
-export const lab = ['/work/mega-drive-menu', '/work/wiizard', '/work/vitaos', '/work/prism', '/work/living-room-music', '/work/classic-mac', '/work/mr2-dash', '/work/gameplay-spotlight', '/work/n64-240p-menu', '/work/hollowtide-experiments', '/work/vita-agent-bridge', '/work/retro-tv', '/work/cell', '/work/crt-geometry', '/work/crt-stands'];
+export const lab = ['/work/wiizard', '/work/vitaos', '/work/prism', '/work/living-room-music', '/work/classic-mac', '/work/mr2-dash', '/work/mega-drive-menu', '/work/gameplay-spotlight', '/work/n64-240p-menu', '/work/hollowtide-experiments', '/work/vita-agent-bridge', '/work/retro-tv', '/work/cell', '/work/crt-geometry', '/work/crt-stands'];
 
 // What each build shows about my UX work (one line on its Builds card), and which ones are
 // console and living-room interfaces: built for a controller or a remote and read from the couch.
