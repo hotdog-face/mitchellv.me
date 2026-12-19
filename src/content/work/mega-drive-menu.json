@@ -3,7 +3,7 @@
   "pageTitle": "Mega Drive Visual Menu - A box-art front end for the Mega EverDrive, on a CRT | Mitchell Vizensky",
   "slug": "mega-drive-menu",
   "order": 0.51,
-  "description": "<p><strong>Problem:</strong> the Mega EverDrive plays every Mega Drive and Genesis game from one SD card, but its menu is a blue list of file names. <strong>Solution:</strong> a visual menu I designed and built that runs on the console itself: box art and gameplay for 800 games, four themes, a jukebox, full-motion video and save states you pick by picture.</p>",
+  "description": "<p><strong>Problem:</strong> the Mega EverDrive plays every Mega Drive and Genesis game from one SD card, but its menu is a list of file names. <strong>Solution:</strong> a visual menu I designed and built that runs on the console itself: box art and illustrations for 800 games, four themes, a jukebox, full-motion video and save states you pick by picture.</p>",
   "meta": {
     "date": "2026",
     "fields": [
@@ -20,16 +20,38 @@
   "dark": false,
   "modules": [
     {
-      "type": "image",
-      "name": "cover",
-      "width": 1280,
-      "height": 960,
-      "alt": "The Mega Drive JP theme: Shinobi III's Genesis box art on a white page with red and green slashes from the 1988 Mega Drive logo, and the Platformers list on the right",
+      "type": "video",
+      "name": "browse",
+      "width": 960,
+      "height": 672,
+      "label": "The Mega Drive JP theme: browsing the Platformers folder, box art changing with the cursor",
       "maxWidth": 1000
     },
     {
       "type": "text",
-      "html": "<h3>The problem</h3><p class=\"ta-l\">A Mega EverDrive Pro is a cartridge that holds a whole library on an SD card. Mine has about 800 games on it, plus Sega CD discs, homebrew and music. The menu it comes with is made for finding a file, not for choosing a game: folder names and ROM file names, white on blue, one screen at a time. On a CRT across the room it was hard to read, and it gave no help with the real question, which is what to play tonight.</p>"
+      "html": "<h3>The problem</h3><p class=\"ta-l\">A Mega EverDrive Pro is a cartridge that holds a whole library on an SD card. Mine has about 800 games on it, plus Sega CD discs, homebrew and music. The menu it comes with is made for finding a file, not for choosing a game: ROM file names, a page at a time, cut off at the edge of the screen. On a CRT across the room it was hard to read, and it gave no help with the real question, which is what to play tonight. Drag the slider to compare it with the same kind of list in the new menu.</p>"
+    },
+    {
+      "type": "compare",
+      "before": {
+        "name": "before",
+        "width": 1280,
+        "height": 896,
+        "alt": "The EverDrive's stock menu: page 3 of 3 of ROM file names in a blocky white font on black, several cut off at the right edge"
+      },
+      "after": {
+        "name": "after",
+        "width": 1280,
+        "height": 896,
+        "alt": "The Visual Menu's Platformers list in Mega Drive JP: Ecco the Dolphin selected, with its box art, publisher and year"
+      },
+      "beforeLabel": "Stock menu",
+      "afterLabel": "Visual Menu",
+      "maxWidth": 1000
+    },
+    {
+      "type": "text",
+      "html": "<p class=\"ta-l\"><small>Stock menu screenshot: <a href=\"https://www.timeextension.com/reviews/mega-everdrive-pro-the-best-flash-cart-for-your-genesis-mega-drive\">Time Extension's Mega EverDrive Pro review</a>.</small></p>"
     },
     {
       "type": "text",
@@ -37,110 +59,123 @@
     },
     {
       "type": "text",
-      "html": "<h3>Mega Drive JP</h3><p class=\"ta-l\">My favorite of the four, and the one I use every day. It takes its graphic language from the 1988 Japanese Mega Drive logo: a white page, the red slash and green sunburst, italic type slanted like the MEGA DRIVE wordmark, and a red bar that follows the cursor. The box art is the hero. The rest steps back.</p>"
+      "html": "<h3>Mega Drive JP</h3><p class=\"ta-l\">My favorite of the four, and the one I use every day. It takes its graphic language from the 1988 Japanese Mega Drive logo: a white page, the red slash and green sunburst, italic type slanted like the MEGA DRIVE wordmark, and a red bar that follows the cursor. The box art is the hero. The rest steps back. The console starts on the logo itself, drawn in as the startup sound plays, and pressing C on a game marks it as a favorite with a small burst of stars.</p>"
     },
     {
       "type": "grid",
       "items": [
         {
-          "kind": "image",
-          "name": "library",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "The library in Mega Drive JP: Two-player games selected, with Streets of Rage 2's box art"
+          "kind": "video",
+          "name": "intro",
+          "width": 960,
+          "height": 672,
+          "ratio": 1.4286,
+          "label": "The startup animation: the Mega Drive logo drawn in, red and green slashes"
         },
         {
-          "kind": "image",
-          "name": "resume",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "The Resume screen in Mega Drive JP: a Shinobi III save shown as a picture of the level, labeled Before your last load, Dec 18, 8:40 PM"
+          "kind": "video",
+          "name": "star",
+          "width": 960,
+          "height": 672,
+          "ratio": 2.0,
+          "label": "Pressing C on Contra - Hard Corps: sparkles burst and a star settles beside the name, shown at quarter speed"
         }
       ]
     },
     {
       "type": "text",
-      "html": "<h3>Three more looks</h3><p class=\"ta-l\"><b>Broadcast</b> is a TV channel: gameplay fills the screen behind a list in a lime bar. <b>Shapes</b> borrows from early-90s Japanese game ads, one game at a time behind a big headline and a burst of color. <b>Sticker</b> is loud: halftone dots, a tilted box and a screenshot pinned beside it. A theme picker in Settings previews each one before you switch.</p>"
+      "html": "<h3>The illustrations</h3><p class=\"ta-l\">Most of the time the menu just sits there between games, so the screensaver is where the art gets to be big. It shows each game's official illustration full screen, the cover and poster art that the box only crops, with its name and studio in the corner, and moves to the next one with a ripple. Each picture is redrawn for the Mega Drive's palette and tile limits; the left side and the bottom are kept soft on purpose, because that's where the menu's text sits in the Broadcast theme.</p>"
+    },
+    {
+      "type": "video",
+      "name": "saver",
+      "width": 960,
+      "height": 672,
+      "label": "The screensaver: full-screen illustrations for Contra Hard Corps, Sonic the Hedgehog 2 and Comix Zone, with a ripple between them",
+      "maxWidth": 1000
+    },
+    {
+      "type": "image",
+      "name": "illustrations",
+      "width": 2016,
+      "height": 672,
+      "alt": "Twelve of the illustrations as the console shows them: Sonic 2, Gunstar Heroes, Shinobi III, Ecco the Dolphin, Alien Soldier, Rocket Knight Adventures, Comix Zone, Beyond Oasis, Ristar, Earthworm Jim, Landstalker and Strider"
+    },
+    {
+      "type": "text",
+      "html": "<h3>Help choosing</h3><p class=\"ta-l\">With 800 games the hard part is deciding. Surprise me spins through the library like a slot machine and lands on something you'd forgotten you had. Top rated, Two-player games and Unplayed gems are lists built ahead of time, so they open instantly.</p>"
+    },
+    {
+      "type": "video",
+      "name": "surprise",
+      "width": 960,
+      "height": 672,
+      "label": "Surprise me: the list spins and settles on Shinobi III",
+      "maxWidth": 900
+    },
+    {
+      "type": "text",
+      "html": "<h3>Three more looks</h3><p class=\"ta-l\"><b>Broadcast</b> is a TV channel: the game's illustration fills the screen behind a list in a lime bar. <b>Shapes</b> borrows from early-90s Japanese game ads, one game at a time behind a big headline and a burst of color. <b>Sticker</b> is loud: halftone dots, a tilted box and a screenshot pinned beside it. A theme picker in Settings previews each one before you switch.</p>"
     },
     {
       "type": "grid",
       "items": [
         {
-          "kind": "image",
-          "name": "broadcast",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "Broadcast theme: the library over a Rocket Knight Adventures level, Surprise me selected"
+          "kind": "video",
+          "name": "theme0",
+          "width": 960,
+          "height": 672,
+          "ratio": 1.4286,
+          "label": "Broadcast theme: illustrations fill the screen behind the list in a lime bar"
         },
         {
-          "kind": "image",
-          "name": "broadcast-game",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "Broadcast theme in the Sega CD folder: Lunar - The Silver Star over one of its cutscenes"
+          "kind": "video",
+          "name": "theme1",
+          "width": 960,
+          "height": 672,
+          "ratio": 1.4286,
+          "label": "Shapes theme: a big headline, an orange burst and the box art"
+        },
+        {
+          "kind": "video",
+          "name": "theme2",
+          "width": 960,
+          "height": 672,
+          "ratio": 1.4286,
+          "label": "Sticker theme: a tilted box and a screenshot on pink halftone dots"
         }
       ]
     },
     {
-      "type": "grid",
-      "items": [
-        {
-          "kind": "image",
-          "name": "shapes",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "Shapes theme: SURPRISE ME in big type, an orange burst and Rocket Knight Adventures' box"
-        },
-        {
-          "kind": "image",
-          "name": "sticker",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "Sticker theme: a tilted Rocket Knight Adventures box and a screenshot on pink halftone dots"
-        }
-      ]
+      "type": "video",
+      "name": "themes",
+      "width": 960,
+      "height": 672,
+      "label": "The theme picker in Settings, previewing each theme before switching",
+      "maxWidth": 900
     },
     {
       "type": "text",
       "html": "<h3>Save states you pick by picture</h3><p class=\"ta-l\">I wanted to finally beat games that never let you save: Contra Hard Corps, Shinobi III, the hard ones. The EverDrive can already save a state with a button combo, but loading one means a menu of slot numbers. A slot number doesn't tell you where you were.</p><p class=\"ta-l\">So when a game has saves, pressing A shows them first, newest first, each as a small picture of the screen you saved on. The menu draws that picture itself from the save file: the game's tiles, scroll, sprites and colors, scaled to half size on a 7.6 MHz processor, a row at a time so it wipes in. Left and right flip between saves, C shows one full screen, and the last card starts a new game. Pick one and the menu puts it in the quick-load slot, so START and B in the game takes you straight there. Nothing is overwritten: the save it replaces moves to a free slot.</p>"
     },
     {
-      "type": "grid",
-      "items": [
-        {
-          "kind": "image",
-          "name": "resume-full",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "A Contra Hard Corps save state shown full screen: the character select screen with the 1P ship"
-        },
-        {
-          "kind": "image",
-          "name": "resume-new",
-          "width": 1280,
-          "height": 960,
-          "ratio": 1.3333,
-          "alt": "The last card in Resume: NEW GAME, Start from the beginning"
-        }
-      ]
+      "type": "video",
+      "name": "resume",
+      "width": 960,
+      "height": 672,
+      "label": "The Resume screen for Shinobi III: save pictures wipe in, flipping between saves, then the New Game card",
+      "maxWidth": 1000
     },
     {
       "type": "text",
       "html": "<h3>A jukebox on the sound chip</h3><p class=\"ta-l\">The Jukebox plays songs arranged for the Mega Drive's own FM synth and PSG, the chips its games use, grouped into discs by artist and genre with album art, a level meter and what's next. Full-motion video plays from the card too, with a Play All that runs a whole set of clips back to back.</p>"
     },
     {
-      "type": "image",
+      "type": "video",
       "name": "jukebox",
-      "width": 1280,
-      "height": 960,
-      "alt": "The Jukebox playing All the Small Things by Blink-182, with the album cover, progress and a level meter",
+      "width": 960,
+      "height": 672,
+      "label": "The Jukebox playing All the Small Things with the album cover, progress and a level meter",
       "maxWidth": 900
     },
     {
