@@ -18,6 +18,10 @@
   },
   "links": [
     {
+      "label": "Download & source (GitHub)",
+      "href": "https://github.com/hotdog-face/mega-drive-visual-menu"
+    },
+    {
       "label": "Tip jar (Ko-fi)",
       "href": "https://ko-fi.com/Y4G62AHO0A"
     }
@@ -162,7 +166,7 @@
     },
     {
       "type": "text",
-      "html": "<h3>Save states you pick by picture</h3><p class=\"ta-l\">I wanted to finally beat games that never let you save: Contra Hard Corps, Shinobi III, the hard ones. The EverDrive can already save a state with a button combo, but loading one means a menu of slot numbers. A slot number doesn't tell you where you were.</p><p class=\"ta-l\">So when a game has saves, pressing A shows them first, newest first, each as a small picture of the screen you saved on. The menu draws that picture itself from the save file: the game's tiles, scroll, sprites and colors, scaled to half size on a 7.6 MHz processor, a row at a time so it wipes in. Left and right flip between saves, C shows one full screen, and the last card starts a new game. Pick one and the menu puts it in the quick-load slot, so START and B in the game takes you straight there. Nothing is overwritten: the save it replaces moves to a free slot.</p>"
+      "html": "<h3>Save states you pick by picture</h3><p class=\"ta-l\">I wanted to finally beat games that never let you save: Contra Hard Corps, Shinobi III, the hard ones. The EverDrive can already save a state with a button combo, but loading one means a menu of slot numbers. A slot number doesn't tell you where you were.</p><p class=\"ta-l\">So when a game has saves, pressing A shows them first, newest first, each as a small picture of the screen you saved on. The menu draws that picture itself from the save file: the game's tiles, scroll, sprites and colors, scaled to half size on a 7.6 MHz processor, a row at a time so it wipes in. Left and right flip between saves, C shows one full screen, and the last card starts a new game. Pick one and the menu puts it in the quick-load slot, so START and B in the game takes you straight there. Nothing is overwritten: the save it replaces moves to a free slot.</p><p class=\"ta-l\"><em>This screen works in the emulator and is still being finished for the real cart, so it isn't in the first download yet. Saving and loading with START + A and START + B already work.</em></p>"
     },
     {
       "type": "video",
