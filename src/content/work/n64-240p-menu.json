@@ -3,7 +3,7 @@
  "pageTitle": "N64 240p Menu - From a file list to a game shelf on a CRT | Mitchell Vizensky",
  "slug": "n64-240p-menu",
  "order": 0.6,
- "description": "<p>The EverDrive's stock menu is a text list of file names. I redesigned it around discovery: cover art, screenshots, descriptions and mood shelves for 90 games, readable from the couch on a real CRT.</p>",
+ "description": "<p>The EverDrive's stock menu is a text list of file names. I redesigned it around discovery: cover art, screenshots, descriptions and mood shelves for 152 games in seven themes, readable from the couch on a real CRT.</p>",
  "meta": {
   "date": "2026",
   "fields": [
@@ -72,7 +72,7 @@
   },
   {
    "type": "text",
-   "html": "<h3>Curate first, keep everything</h3><p class=\"ta-l\">Before any interface work I fixed the information. I read the game code from every ROM's header and grouped files by game, which took 2,707 files down to 835 unique games. From those I curated a front page of about a hundred, since trimmed to 90: the classics, hidden gems and the hacks and translations worth playing. Nothing was thrown away. The full library is still one press of B away in the file browser, so the curated shelf adds a front door without taking anything out of reach.</p>"
+   "html": "<h3>Curate first, keep everything</h3><p class=\"ta-l\">Before any interface work I fixed the information. I read the game code from every ROM's header and grouped files by game, which took 2,707 files down to 835 unique games. From those I curated a front page of about a hundred, trimmed to 90 and since grown to 152: the classics, hidden gems and the hacks and translations worth playing. Nothing was thrown away. The full library is still a menu away in the file browser, so the curated shelf adds a front door without taking anything out of reach.</p>"
   },
   {
    "type": "image",
@@ -84,11 +84,115 @@
   },
   {
    "type": "text",
-   "html": "<h3>Recognise, then decide</h3><p class=\"ta-l\">The screen splits in two. Along the top, covers scroll like boxes on a shelf, so you can spot a game by its art before you read a word. Below, the selected game gets a gameplay screenshot and a short description, which answers the questions a file name can't: what is this, and do I want to play it right now? The controls (A play, B files, L shelf, Z random, R menu) stay on screen the whole time.</p>"
+   "html": "<h3>Recognise, then decide</h3><p class=\"ta-l\">In the first version the screen splits in two. Along the top, covers scroll like boxes on a shelf, so you can spot a game by its art before you read a word. Below, the selected game gets a gameplay screenshot and a short description, which answers the questions a file name can't: what is this, and do I want to play it right now? The controls stay on screen the whole time.</p>"
   },
   {
    "type": "text",
-   "html": "<h3>Help for when you don't know what you want</h3><ul><li><b>Mood shelves.</b> Party, Racing, Action, Adventure, Chill and Homebrew, cycled with L. They match how people actually choose on a games night (\"something for four players\") better than an alphabetical list does.</li><li><b>Random pick.</b> Z jumps to a random game, which turns up things you'd forgotten were on the card.</li><li><b>Back to where you were.</b> The menu starts on the game you played last.</li><li><b>Saves at a glance.</b> A badge marks games you already have progress in.</li><li><b>Custom covers for hacks.</b> Romhacks reuse their base game's code, so Star Road showed up as plain Super Mario 64. I made covers so each one is recognisable on the shelf.</li></ul>"
+   "html": "<h3>Help for when you don't know what you want</h3><ul><li><b>Mood shelves.</b> Party, Racing, Action, Adventure, Chill and Homebrew, cycled with L. B always backs out to All. They match how people actually choose on a games night (\"something for four players\") better than an alphabetical list does.</li><li><b>Stars.</b> C-Right stars a game, and a Starred shelf appears once there is one.</li><li><b>Random pick.</b> Z jumps to a random game, which turns up things you'd forgotten were on the card.</li><li><b>Back to where you were.</b> The menu starts on the game you played last.</li><li><b>Saves at a glance.</b> A badge marks games you already have progress in.</li><li><b>Custom covers for hacks.</b> Romhacks reuse their base game's code, so Star Road showed up as plain Super Mario 64. I made covers so each one is recognisable on the shelf.</li></ul>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Seven ways to see the same shelf</h3><p class=\"ta-l\">The first version had one look. For the second round I brought over what worked on my <a href=\"/work/mega-drive-menu\">Mega Drive menu</a> and gave the N64 seven themes, picked and previewed from the R menu. They all share the same shelves, stars and controls, so switching themes never means relearning the menu.</p><ul><li><b>Japan Box</b> (the default): a big, sharp Japanese box cover, where most of the era's best illustration is, beside an info card and a strip of the next covers.</li><li><b>Showcase</b>: full-screen key art behind the game list, with the game's own logo.</li><li><b>Paint</b>: chunky toolbox icons for the shelves, a framed screenshot and a die-cut cover sticker.</li><li><b>Pikachu, Classic, iQue and Grape</b>: a bright game shelf, a charcoal 3D carousel, a light card grid with shelf tabs, and a purple cover row.</li></ul>"
+  },
+  {
+   "type": "image",
+   "name": "theme-japanbox",
+   "width": 1280,
+   "height": 960,
+   "alt": "Japan Box theme: Sin and Punishment selected, its Japanese box large on the left, title, developer, year and NTSC tags on a card to the right, and a strip of the next covers below",
+   "maxWidth": 1000
+  },
+  {
+   "type": "grid",
+   "items": [
+    {
+     "kind": "image",
+     "name": "theme-showcase",
+     "width": 1280,
+     "height": 960,
+     "alt": "Showcase theme: 19XX selected, its character-select fighters filling the screen behind the game list, with the 19XX logo bottom left",
+     "ratio": 1.3333
+    },
+    {
+     "kind": "image",
+     "name": "theme-paint",
+     "width": 1280,
+     "height": 960,
+     "alt": "Paint theme: Mario Kart 64 selected, shelf icons down the left, a framed gameplay screenshot and a cover sticker, on a blue checked background",
+     "ratio": 1.3333
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "items": [
+    {
+     "kind": "image",
+     "name": "theme-pikachu",
+     "width": 1280,
+     "height": 960,
+     "alt": "Pikachu theme: Pokemon Snap selected in a row of covers on yellow stripes, with its title and a screenshot on a blue band",
+     "ratio": 1.3333
+    },
+    {
+     "kind": "image",
+     "name": "theme-classic",
+     "width": 1280,
+     "height": 960,
+     "alt": "Classic theme: Star Fox 64 lifted out of a charcoal carousel of covers, with its logo below",
+     "ratio": 1.3333
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "items": [
+    {
+     "kind": "image",
+     "name": "theme-ique",
+     "width": 1280,
+     "height": 960,
+     "alt": "iQue theme: a light grid of eight cover cards with shelf tabs above and a detail card for Kirby 64 on the right",
+     "ratio": 1.3333
+    },
+    {
+     "kind": "image",
+     "name": "theme-grape",
+     "width": 1280,
+     "height": 960,
+     "alt": "Grape theme: Majora's Mask selected in a cover row on purple, with its title and description below",
+     "ratio": 1.3333
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"ta-l\"><small>Captured in the ares emulator from the same build that runs on the console: 640×240, shown line-doubled.</small></p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Every game gets its own art, hacks included</h3><p class=\"ta-l\">Hacks and translations share their base game's code, so a menu that looks art up by code shows Super Mario 64 for every Mario 64 hack. I gave each one its own entry with a proper title, credits, release date and art. 19XX, a Smash Bros. mod and the best game on my card, gets art built from its own character-select screen. Translations like Bangai-O, Shiren the Wanderer 2, Sin and Punishment and Doubutsu no Mori keep their Japanese box art under an English title.</p><p class=\"ta-l\">Leave the menu alone for a couple of minutes and it becomes a slow slideshow of full box illustrations, the art that was hard to see on a shelf in the first place.</p>"
+  },
+  {
+   "type": "grid",
+   "items": [
+    {
+     "kind": "image",
+     "name": "hack-bangaio",
+     "width": 1280,
+     "height": 960,
+     "alt": "Showcase theme on Bangai-O (English): the mech and pilots from the Japanese box behind the list, with credits for Treasure and the translators",
+     "ratio": 1.3333
+    },
+    {
+     "kind": "image",
+     "name": "screensaver",
+     "width": 1280,
+     "height": 960,
+     "alt": "The screensaver: San Francisco Rush's full box illustration over a blurred copy of itself, with its title and year",
+     "ratio": 1.3333
+    }
+   ]
   },
   {
    "type": "text",
@@ -104,7 +208,7 @@
   },
   {
    "type": "text",
-   "html": "<h3>Built on real hardware, tested on the couch</h3><p class=\"ta-l\">The front end started from N64FlashcartMenu, an open-source replacement for the stock menu, with a community cover-art front end. I designed the experience and built it with AI coding tools across 28 builds, each played on the real console and TV. Playtest notes drove the changes: text that overlapped at 240p, a grid that loaded too slowly, screenshots that vanished while scrolling. My cart's 2014 bootloader turned out to hold a menu of only about 2 MB, so I moved 48 MB of cover art onto the SD card as one indexed file, which also made art load much faster. I wrote up that limit for the upstream project so other owners of this cart don't hit the same wall.</p><p class=\"ta-l\">Later the menu itself started damaging the SD card: it rewrote its history file every time a game launched, and on this cart those rewrites corrupted the card's file table, eventually wiping the menu off the card. Now the menu rewrites its files in place at a fixed size, so launching a game never touches the file table. That fix is confirmed on the console.</p><p><a href=\"https://github.com/hotdog-face/n64-240p-menu\">View the source on GitHub</a></p>"
+   "html": "<h3>Built on real hardware, tested on the couch</h3><p class=\"ta-l\">The front end started from N64FlashcartMenu, an open-source replacement for the stock menu, with a community cover-art front end. I designed the experience and built it with AI coding tools across more than 30 builds, each played on the real console and TV. Playtest notes drove the changes: text that overlapped at 240p, a grid that loaded too slowly, screenshots that vanished while scrolling. My cart's 2014 bootloader turned out to hold a menu of only about 2 MB, so I moved 48 MB of cover art onto the SD card as one indexed file, which also made art load much faster. I wrote up that limit for the upstream project so other owners of this cart don't hit the same wall.</p><p class=\"ta-l\">Later the menu itself started damaging the SD card: it rewrote its history file every time a game launched, and on this cart those rewrites corrupted the card's file table, eventually wiping the menu off the card. Now the menu rewrites its files in place at a fixed size, so launching a game never touches the file table. That fix is confirmed on the console.</p><p><a href=\"https://github.com/hotdog-face/n64-240p-menu\">View the source on GitHub</a></p>"
   }
  ]
 }
