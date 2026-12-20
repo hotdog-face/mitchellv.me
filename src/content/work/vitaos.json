@@ -117,6 +117,10 @@
   {
    "type": "text",
    "html": "<h3>Details that make it feel like a console</h3><ul><li>Finds everything on the memory card by itself, with no setup.</li><li>Files, Settings, search, an on-screen keyboard, toasts, UI sounds and a live, tilt-aware background.</li><li>An optional plugin makes VitaOS start at power-on and turns the PS button into a Home button, the way HOME works on a Switch.</li><li>Updates itself from Settings with one button.</li><li>Opens quickly: on my Vita the first screen is complete about four and a half seconds after it starts.</li><li>Speaks eight languages: English, Español, Português, Français, Deutsch, Italiano, 日本語 and Русский.</li></ul><p><a href=\"https://github.com/hotdog-face/VitaOS\">View VitaOS on GitHub</a></p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>From the community</h3><p class=\"ta-l\">I released VitaOS for free on GitHub and shared it on r/vitahacks. A few of the replies from people who tried it:</p><ul class=\"quotes\"><li><q>okay this is the thing i always wanted, and it's just incredible!</q><cite>u/UnhappyCommand509</cite></li><li><q>I have been using this app for a few days and I really like it</q><cite>u/aPSvitafan</cite></li><li><q>Very well put together. Good luck with the project.</q><cite>u/Zuluuk1</cite></li><li><q>It's really good and I love it</q><cite>u/Playful_Carry2385</cite></li><li><q>Thank you so much for the contribution to the community… I’m going to share it in Facebook groups 🙌</q><cite>u/marianoeco, translated from Spanish</cite></li></ul>"
   }
  ]
 }
