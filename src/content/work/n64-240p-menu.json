@@ -170,14 +170,6 @@
    "html": "<h3>Designed for 240 lines</h3><p class=\"ta-l\">I rebuilt the menu to output 640 by 240 progressive, the same signal N64 games send, so it's sharp and steady on the CRT instead of flickering in 480i. Every pixel is twice as tall as it is wide and there's half the vertical space, so I halved the vertical layout, drew art at half height so the TV's stretch makes it look right, and widened the fonts to keep text readable from the couch. Everything sits inside the overscan, where the CRT can't crop it. A 240p test pattern is pinned first on the shelf for checking the TV before playing.</p>"
   },
   {
-   "type": "image",
-   "name": "bootloader",
-   "width": 1150,
-   "height": 720,
-   "alt": "The EverDrive-64 V3 bootloader's error screen on the Trinitron",
-   "maxWidth": 800
-  },
-  {
    "type": "text",
    "html": "<h3>Built on real hardware, tested on the couch</h3><p class=\"ta-l\">The front end started from N64FlashcartMenu, an open-source replacement for the stock menu, with a community cover-art front end. I designed the experience and built it with AI coding tools across more than 30 builds, each played on the real console and TV. Playtest notes drove the changes: text that overlapped at 240p, a grid that loaded too slowly, screenshots that vanished while scrolling. My cart's 2014 bootloader turned out to hold a menu of only about 2 MB, so I moved 48 MB of cover art onto the SD card as one indexed file, which also made art load much faster. I wrote up that limit for the upstream project so other owners of this cart don't hit the same wall.</p><p class=\"ta-l\">Later the menu itself started damaging the SD card: it rewrote its history file every time a game launched, and on this cart those rewrites corrupted the card's file table, eventually wiping the menu off the card. Now the menu rewrites its files in place at a fixed size, so launching a game never touches the file table. That fix is confirmed on the console.</p><p><a href=\"https://github.com/hotdog-face/n64-240p-menu\">View the source on GitHub</a></p>"
   }
