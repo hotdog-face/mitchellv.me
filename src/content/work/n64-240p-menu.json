@@ -171,6 +171,10 @@
   },
   {
    "type": "text",
+   "html": "<h3>Asked for by the community</h3><p class=\"ta-l\">When I shared my <a href=\"/work/mega-drive-menu\">Mega Drive menu</a> on r/SEGAGENESIS, one reply asked the obvious next question:</p><ul class=\"quotes\"><li><q>N64 when?</q><cite><span class=\"av\" style=\"--h:342\" aria-hidden=\"true\">T</span><span>u/ThaddeusJP</span></cite></li></ul><p class=\"ta-l\">This is the answer. Like the Mega Drive menu, it's free and open source on <a href=\"https://github.com/hotdog-face/n64-240p-menu\">GitHub</a> for anyone with an EverDrive-64 V3.</p>"
+  },
+  {
+   "type": "text",
    "html": "<h3>Built on real hardware, tested on the couch</h3><p class=\"ta-l\">The front end started from N64FlashcartMenu, an open-source replacement for the stock menu, with a community cover-art front end. I designed the experience and built it with AI coding tools across more than 30 builds, each played on the real console and TV. Playtest notes drove the changes: text that overlapped at 240p, a grid that loaded too slowly, screenshots that vanished while scrolling. My cart's 2014 bootloader turned out to hold a menu of only about 2 MB, so I moved 48 MB of cover art onto the SD card as one indexed file, which also made art load much faster. I wrote up that limit for the upstream project so other owners of this cart don't hit the same wall.</p><p class=\"ta-l\">Later the menu itself started damaging the SD card: it rewrote its history file every time a game launched, and on this cart those rewrites corrupted the card's file table, eventually wiping the menu off the card. Now the menu rewrites its files in place at a fixed size, so launching a game never touches the file table. That fix is confirmed on the console.</p><p><a href=\"https://github.com/hotdog-face/n64-240p-menu\">View the source on GitHub</a></p>"
   }
  ]
