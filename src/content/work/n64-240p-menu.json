@@ -13,7 +13,7 @@
   ]
  },
  "card": {
-  "image": "cover",
+  "image": "theme-japanbox",
   "line": "2026 · Build · N64 front end for a CRT"
  },
  "links": [
@@ -31,10 +31,10 @@
  "modules": [
   {
    "type": "image",
-   "name": "cover",
-   "width": 1150,
-   "height": 900,
-   "alt": "The carousel on a Sony Trinitron XBR: a 240p test pattern, 1080 Snowboarding and Mario Kart 64 covers above, a 1080 screenshot and description below",
+   "name": "theme-japanbox",
+   "width": 1280,
+   "height": 960,
+   "alt": "Japan Box theme: Sin and Punishment selected, its Japanese box large on the left, title, developer, year and NTSC tags on a card to the right, and a strip of the next covers below",
    "maxWidth": 1000
   },
   {
@@ -54,17 +54,17 @@
     },
     {
      "kind": "image",
-     "name": "carousel",
-     "width": 1150,
-     "height": 900,
-     "alt": "After: the carousel, with covers along the top and a screenshot and description of the selected game below",
-     "ratio": 1.2778
+     "name": "theme-showcase",
+     "width": 1280,
+     "height": 960,
+     "alt": "After: the Showcase theme, 19XX selected, its fighters filling the screen behind the game list",
+     "ratio": 1.3333
     }
    ]
   },
   {
    "type": "text",
-   "html": "<p class=\"ta-l\"><small>Before: krikzz's stock EverDrive-64 menu (photo: <a href=\"https://flashcartcentral.blogspot.com/2013/12/krikzz-everdrive-64-nintendo-64-flash.html\">Flashcart Review Central</a>). After: my redesign, on a Sony Trinitron.</small></p>"
+   "html": "<p class=\"ta-l\"><small>Before: krikzz's stock EverDrive-64 menu (photo: <a href=\"https://flashcartcentral.blogspot.com/2013/12/krikzz-everdrive-64-nintendo-64-flash.html\">Flashcart Review Central</a>). After: my redesign, in the Showcase theme (emulator capture).</small></p>"
   },
   {
    "type": "text",
@@ -75,16 +75,8 @@
    "html": "<h3>Curate first, keep everything</h3><p class=\"ta-l\">Before any interface work I fixed the information. I read the game code from every ROM's header and grouped files by game, which took 2,707 files down to 835 unique games. From those I curated a front page of about a hundred, trimmed to 90 and since grown to 152: the classics, hidden gems and the hacks and translations worth playing. Nothing was thrown away. The full library is still a menu away in the file browser, so the curated shelf adds a front door without taking anything out of reach.</p>"
   },
   {
-   "type": "image",
-   "name": "racing",
-   "width": 1150,
-   "height": 900,
-   "alt": "Further along the shelf, with Cruis'n World selected and its gameplay screenshot below",
-   "maxWidth": 900
-  },
-  {
    "type": "text",
-   "html": "<h3>Recognise, then decide</h3><p class=\"ta-l\">In the first version the screen splits in two. Along the top, covers scroll like boxes on a shelf, so you can spot a game by its art before you read a word. Below, the selected game gets a gameplay screenshot and a short description, which answers the questions a file name can't: what is this, and do I want to play it right now? The controls stay on screen the whole time.</p>"
+   "html": "<h3>Recognise, then decide</h3><p class=\"ta-l\">Covers come first, like boxes on a shelf, so you can spot a game by its art before you read a word. Then the selected game gets a gameplay screenshot and a short description, which answers the questions a file name can't: what is this, and do I want to play it right now? The controls stay on screen the whole time.</p>"
   },
   {
    "type": "text",
@@ -92,27 +84,11 @@
   },
   {
    "type": "text",
-   "html": "<h3>Seven ways to see the same shelf</h3><p class=\"ta-l\">The first version had one look. For the second round I brought over what worked on my <a href=\"/work/mega-drive-menu\">Mega Drive menu</a> and gave the N64 seven themes, picked and previewed from the R menu. They all share the same shelves, stars and controls, so switching themes never means relearning the menu.</p><ul><li><b>Japan Box</b> (the default): a big, sharp Japanese box cover, where most of the era's best illustration is, beside an info card and a strip of the next covers.</li><li><b>Showcase</b>: full-screen key art behind the game list, with the game's own logo.</li><li><b>Paint</b>: chunky toolbox icons for the shelves, a framed screenshot and a die-cut cover sticker.</li><li><b>Pikachu, Classic, iQue and Grape</b>: a bright game shelf, a charcoal 3D carousel, a light card grid with shelf tabs, and a purple cover row.</li></ul>"
-  },
-  {
-   "type": "image",
-   "name": "theme-japanbox",
-   "width": 1280,
-   "height": 960,
-   "alt": "Japan Box theme: Sin and Punishment selected, its Japanese box large on the left, title, developer, year and NTSC tags on a card to the right, and a strip of the next covers below",
-   "maxWidth": 1000
+   "html": "<h3>Seven ways to see the same shelf</h3><p class=\"ta-l\">The first version had one look, a split screen of covers over a screenshot. For the second round I brought over what worked on my <a href=\"/work/mega-drive-menu\">Mega Drive menu</a> and gave the N64 seven themes, picked and previewed from the R menu. They all share the same shelves, stars and controls, so switching themes never means relearning the menu.</p><ul><li><b>Japan Box</b> (the default): a big, sharp Japanese box cover, where most of the era's best illustration is, beside an info card and a strip of the next covers.</li><li><b>Showcase</b>: full-screen key art behind the game list, with the game's own logo.</li><li><b>Paint</b>: chunky toolbox icons for the shelves, a framed screenshot and a die-cut cover sticker.</li><li><b>Pikachu, Classic, iQue and Grape</b>: a bright game shelf, a charcoal 3D carousel, a light card grid with shelf tabs, and a purple cover row.</li></ul>"
   },
   {
    "type": "grid",
    "items": [
-    {
-     "kind": "image",
-     "name": "theme-showcase",
-     "width": 1280,
-     "height": 960,
-     "alt": "Showcase theme: 19XX selected, its character-select fighters filling the screen behind the game list, with the 19XX logo bottom left",
-     "ratio": 1.3333
-    },
     {
      "kind": "image",
      "name": "theme-paint",
@@ -120,12 +96,7 @@
      "height": 960,
      "alt": "Paint theme: Mario Kart 64 selected, shelf icons down the left, a framed gameplay screenshot and a cover sticker, on a blue checked background",
      "ratio": 1.3333
-    }
-   ]
-  },
-  {
-   "type": "grid",
-   "items": [
+    },
     {
      "kind": "image",
      "name": "theme-pikachu",
@@ -133,14 +104,6 @@
      "height": 960,
      "alt": "Pikachu theme: Pokemon Snap selected in a row of covers on yellow stripes, with its title and a screenshot on a blue band",
      "ratio": 1.3333
-    },
-    {
-     "kind": "image",
-     "name": "theme-classic",
-     "width": 1280,
-     "height": 960,
-     "alt": "Classic theme: Star Fox 64 lifted out of a charcoal carousel of covers, with its logo below",
-     "ratio": 1.3333
     }
    ]
   },
@@ -149,21 +112,29 @@
    "items": [
     {
      "kind": "image",
+     "name": "theme-classic",
+     "width": 1280,
+     "height": 960,
+     "alt": "Classic theme: Star Fox 64 lifted out of a charcoal carousel of covers, with its logo below",
+     "ratio": 1.3333
+    },
+    {
+     "kind": "image",
      "name": "theme-ique",
      "width": 1280,
      "height": 960,
      "alt": "iQue theme: a light grid of eight cover cards with shelf tabs above and a detail card for Kirby 64 on the right",
      "ratio": 1.3333
-    },
-    {
-     "kind": "image",
-     "name": "theme-grape",
-     "width": 1280,
-     "height": 960,
-     "alt": "Grape theme: Majora's Mask selected in a cover row on purple, with its title and description below",
-     "ratio": 1.3333
     }
    ]
+  },
+  {
+   "type": "image",
+   "name": "theme-grape",
+   "width": 1280,
+   "height": 960,
+   "alt": "Grape theme: Majora's Mask selected in a cover row on purple, with its title and description below",
+   "maxWidth": 800
   },
   {
    "type": "text",
