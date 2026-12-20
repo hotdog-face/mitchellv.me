@@ -171,7 +171,7 @@
   },
   {
    "type": "text",
-   "html": "<h3>Asked for by the community</h3><p class=\"ta-l\">When I shared my <a href=\"/work/mega-drive-menu\">Mega Drive menu</a> on r/SEGAGENESIS, one reply asked the obvious next question:</p><ul class=\"quotes\"><li><q>N64 when?</q><cite><span class=\"av\" style=\"--h:342\" aria-hidden=\"true\">T</span><span>u/ThaddeusJP</span></cite></li></ul><p class=\"ta-l\">This is the answer. Like the Mega Drive menu, it's free and open source on <a href=\"https://github.com/hotdog-face/n64-240p-menu\">GitHub</a> for anyone with an EverDrive-64 V3.</p>"
+   "html": "<h3>Asked for by the community</h3><p class=\"ta-l\">When I shared my <a href=\"/work/mega-drive-menu\">Mega Drive menu</a> on r/SEGAGENESIS, one reply asked the obvious next question:</p><ul class=\"quotes\"><li><q>N64 when?</q><cite><img class=\"av\" src=\"/assets/avatars/thaddeusjp.webp\" width=\"36\" height=\"36\" alt=\"\" loading=\"lazy\"><span>u/ThaddeusJP</span></cite></li></ul><p class=\"ta-l\">This is the answer. Like the Mega Drive menu, it's free and open source on <a href=\"https://github.com/hotdog-face/n64-240p-menu\">GitHub</a> for anyone with an EverDrive-64 V3.</p>"
   },
   {
    "type": "text",
