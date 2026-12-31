@@ -3,7 +3,7 @@
  "pageTitle": "N64 240p Menu - From a file list to a game shelf on a CRT | Mitchell Vizensky",
  "slug": "n64-240p-menu",
  "order": 0.6,
- "description": "<p>The EverDrive's stock menu is a text list of file names. I redesigned it around discovery: cover art, screenshots, descriptions and mood shelves for 158 games in ten themes, readable from the couch on a real CRT.</p>",
+ "description": "<p>My EverDrive starts on a list of file names. I wanted it to feel like picking a game off a shelf, so I designed a new menu for it: box art, ten themes and 158 games, made for the CRT my N64 is plugged into.</p>",
  "meta": {
   "date": "2026",
   "fields": [
@@ -20,10 +20,6 @@
   {
    "label": "View on GitHub",
    "href": "https://github.com/hotdog-face/n64-240p-menu"
-  },
-  {
-   "label": "The bootloader write-up I filed upstream",
-   "href": "https://github.com/Polprzewodnikowy/N64FlashcartMenu/issues/353"
   }
  ],
  "background": "#101224",
@@ -39,7 +35,7 @@
   },
   {
    "type": "text",
-   "html": "<h3>Overview</h3><p class=\"ta-l\">An EverDrive lets a Nintendo 64 play games from an SD card. The menu it ships with, from its maker krikzz, is a text list: folder names and ROM file names in a small font, one screen at a time. It works if you already know exactly what you want and where you put it. It does nothing to help you choose.</p><p class=\"ta-l\">I redesigned the experience around browsing and discovery, the way a shelf of boxed games works, and built it to run in true 240p on the Trinitron my N64 is plugged into.</p>"
+   "html": "<h3>Why I made it</h3><p class=\"ta-l\">An EverDrive is a cartridge that plays Nintendo 64 games from an SD card. It starts on a plain list of file names, and scrolling through file names on a CRT never felt like picking a game.</p><p class=\"ta-l\">I wanted the feeling of standing in front of a shelf of boxes. So I designed that.</p>"
   },
   {
    "type": "grid",
@@ -64,27 +60,27 @@
   },
   {
    "type": "text",
-   "html": "<p class=\"ta-l\"><small>Before: krikzz's stock EverDrive-64 menu (photo: <a href=\"https://flashcartcentral.blogspot.com/2013/12/krikzz-everdrive-64-nintendo-64-flash.html\">Flashcart Review Central</a>). After: my redesign, in the Showcase theme (emulator capture).</small></p>"
+   "html": "<p class=\"ta-l\"><small>Before: the menu the EverDrive comes with (photo: <a href=\"https://flashcartcentral.blogspot.com/2013/12/krikzz-everdrive-64-nintendo-64-flash.html\">Flashcart Review Central</a>). After: mine, in the Showcase theme.</small></p>"
   },
   {
    "type": "text",
-   "html": "<h3>The problem with a file list</h3><ul><li><b>File names aren't game names.</b> \"Legend of Zelda, The - Majora's Mask (USA).z64\" and \"001 Conker...\" are what you read, sorted by whatever the file happens to start with.</li><li><b>Too much, all at once.</b> My card held 2,707 ROM files: region variants, duplicates from collections, hacks, translations and prototypes. Finding one game meant drilling through folders and scrolling hundreds of near-identical rows.</li><li><b>Nothing to recognise.</b> No box art, no screenshot, no description, so a game you'd love but don't remember the name of is invisible.</li><li><b>Hard to read from the couch.</b> Small text on a CRT, in a flickering 480i picture, from across the room.</li></ul>"
+   "html": "<h3>A shelf worth browsing</h3><p class=\"ta-l\">My card had 2,707 files on it, a lot of them the same game over and over. I sorted them down to 835 games, then picked the ones that belong up front: the classics, some hidden gems, and the fan-made hacks and translations worth playing. That shelf is at 158 games now. Everything else is still on the card, one menu away.</p><p class=\"ta-l\">You see the box first, because that's how you recognize a game. Stop on one and you get its title, who made it and what it needs, like a Rumble Pak or a second controller.</p>"
   },
   {
    "type": "text",
-   "html": "<h3>Curate first, keep everything</h3><p class=\"ta-l\">Before any interface work I fixed the information. I read the game code from every ROM's header and grouped files by game, which took 2,707 files down to 835 unique games. From those I curated a front page of about a hundred, trimmed to 90 and since grown to 158: the classics, hidden gems and the hacks and translations worth playing. Nothing was thrown away. The full library is still a menu away in the file browser, so the curated shelf adds a front door without taking anything out of reach.</p>"
+   "html": "<h3>Pick up the box</h3><p class=\"ta-l\">Half the fun of a shelf is picking something up and turning it over. Here you can. The box spins around to show its back, along with the story, the controls and a few tips, like the manual you lost years ago.</p><p class=\"ta-l\">Press A and the box opens, the cartridge drops into the console and the game starts.</p>"
+  },
+  {
+   "type": "video",
+   "name": "box-and-launch",
+   "width": 1280,
+   "height": 960,
+   "label": "The Majora's Mask box spins round to show its back with story and badges, then the launch animation drops its cartridge into the console, and the menu comes back saying Game saved",
+   "maxWidth": 1000
   },
   {
    "type": "text",
-   "html": "<h3>Recognise, then decide</h3><p class=\"ta-l\">Covers come first, like boxes on a shelf, so you can spot a game by its art before you read a word. Then the selected game gets a gameplay screenshot and a short description, which answers the questions a file name can't: what is this, and do I want to play it right now? The controls stay on screen the whole time.</p>"
-  },
-  {
-   "type": "text",
-   "html": "<h3>Help for when you don't know what you want</h3><ul><li><b>Mood shelves.</b> Party, Racing, Action, Adventure, Chill and Homebrew, cycled with L. B always backs out to All. They match how people actually choose on a games night (\"something for four players\") better than an alphabetical list does.</li><li><b>Stars.</b> C-Right stars a game, and a Starred shelf appears once there is one.</li><li><b>Surprise me.</b> Press Z, say how many are playing, what kind of game and how long you've got, and it rolls a match. It turns up things you'd forgotten were on the card.</li><li><b>Back to where you were.</b> The menu starts on the last games you played.</li><li><b>What you need, at a glance.</b> Small badges show how many can play and whether a game uses a Rumble Pak, Controller Pak or Expansion Pak.</li><li><b>Custom covers for hacks.</b> Romhacks reuse their base game's code, so Star Road showed up as plain Super Mario 64. I made covers so each one is recognisable on the shelf.</li></ul>"
-  },
-  {
-   "type": "text",
-   "html": "<h3>Ten ways to see the same shelf</h3><p class=\"ta-l\">The first version had one look, a split screen of covers over a screenshot. The menu now has ten themes, picked and previewed from the R menu, each with its own layout, music and sounds. They all share the same shelves, stars and controls, so switching themes never means relearning the menu.</p><ul><li><b>Japan Box</b> (the default): the Japanese box, where most of the era's best illustration is, on a red band like the ones on imported games.</li><li><b>Showcase</b>: full-screen key art behind the game list, with the game's own logo.</li><li><b>Paint</b>: chunky toolbox icons for the shelves, a framed screenshot and a die-cut cover sticker.</li><li><b>Ice Blue and Atomic Purple</b>: two of the console's own colours. One slides cartridges down a frozen runway, the other plugs covers into a see-through circuit board.</li><li><b>Kiosk</b>: the demo stand from the toy shop. The TV shows snow, then the game.</li><li><b>Pikachu, Classic, iQue and Grape</b>: a loud yellow burst, a spotlit stage, a tilted wall of boxes and a purple carousel.</li></ul>"
+   "html": "<h3>Ten themes</h3><p class=\"ta-l\">One look wasn't enough for a library like this, so there are ten. Each has its own layout, music and sounds, and you can switch any time without relearning anything.</p><ul><li><b>Japan Box</b> is the one it starts with. The Japanese boxes have some of the best art of the era, so they get the most room.</li><li><b>Showcase</b> fills the screen with a game's artwork and logo.</li><li><b>Paint</b> is a toy paint program, with chunky buttons and a sticker of the cover.</li><li><b>Kiosk</b> is the demo stand at the toy store.</li><li><b>Ice Blue</b> and <b>Atomic Purple</b> come from the see-through consoles.</li><li><b>Pikachu, Classic, iQue and Grape</b> go from very loud to pretty calm.</li></ul>"
   },
   {
    "type": "grid",
@@ -172,23 +168,15 @@
   },
   {
    "type": "text",
-   "html": "<p class=\"ta-l\"><small>Captured in the ares emulator from the same build that runs on the console: 640×240, shown line-doubled.</small></p>"
+   "html": "<p class=\"ta-l\"><small>The menu pictures and video on this page were captured in an emulator.</small></p>"
   },
   {
    "type": "text",
-   "html": "<h3>The box, not just the cover</h3><p class=\"ta-l\">Half the fun of a shelf of games is picking one up. Press C-Left and the box spins round, so you can read the back, then flip through the controls and a few tips, like the manual you no longer have. Press A and the box opens, the cartridge rises out and drops into the console, and the game starts. It takes a second and a half, and any button skips it.</p><p class=\"ta-l\">Left alone, the menu now acts like an arcade cabinet and plays clips of your games until someone picks up a controller. Switch the console on again and the last games you played come first.</p>"
-  },
-  {
-   "type": "video",
-   "name": "box-and-launch",
-   "width": 1280,
-   "height": 960,
-   "label": "The Majora's Mask box spins round to show its back with story and badges, then the launch animation drops its cartridge into the console, and the menu comes back saying Game saved",
-   "maxWidth": 1000
+   "html": "<h3>When you don't know what to play</h3><ul><li><b>Surprise me.</b> Say how many people are playing, what kind of game you want and how long you've got, and it picks one for you.</li><li><b>Shelves for a mood.</b> Party, Racing, Action, Adventure, Chill and Homebrew.</li><li><b>Stars.</b> Mark the games you love and they get a shelf of their own.</li><li><b>Continue.</b> The last games you played are waiting when you turn the console on.</li></ul><p class=\"ta-l\">Leave it alone and it turns into a store display, playing clips of your games and showing off the box art full screen.</p>"
   },
   {
    "type": "text",
-   "html": "<h3>Every game gets its own art, hacks included</h3><p class=\"ta-l\">Hacks and translations share their base game's code, so a menu that looks art up by code shows Super Mario 64 for every Mario 64 hack. I gave each one its own entry with a proper title, credits, release date and art. 19XX, a Smash Bros. mod and the best game on my card, gets art built from its own character-select screen. Translations like Bangai-O, Shiren the Wanderer 2, Sin and Punishment and Doubutsu no Mori keep their Japanese box art under an English title.</p><p class=\"ta-l\">Between clips, the idle menu is a slow slideshow of full box illustrations, the art that was hard to see on a shelf in the first place.</p>"
+   "html": "<h3>Hacks get real covers too</h3><p class=\"ta-l\">Fan-made games usually show up looking like the game they're based on, so every Mario 64 hack is just Super Mario 64 again. I gave them their own covers, titles and credits. 19XX, a Smash Bros. mod and the best game on my card, has a cover made from its own character select screen. The Japanese games with English translations keep their original box art.</p>"
   },
   {
    "type": "grid",
@@ -213,19 +201,11 @@
   },
   {
    "type": "text",
-   "html": "<h3>Designed for 240 lines</h3><p class=\"ta-l\">I rebuilt the menu to output 640 by 240 progressive, the same signal N64 games send, so it's sharp and steady on the CRT instead of flickering in 480i. Every pixel is twice as tall as it is wide and there's half the vertical space, so I halved the vertical layout, drew art at half height so the TV's stretch makes it look right, and widened the fonts to keep text readable from the couch. Everything sits inside the overscan, where the CRT can't crop it. A 240p test pattern is pinned first on the shelf for checking the TV before playing.</p>"
+   "html": "<h3>Made for a CRT</h3><p class=\"ta-l\">Everything is drawn at 240p, the way N64 games are, so it sits still and looks sharp on a tube TV. The type is big enough to read from the couch, and nothing important sits near the edges where the TV cuts it off. I checked it on my own console and TV as I went, and changed whatever bugged me from across the room.</p>"
   },
   {
    "type": "text",
-   "html": "<h3>Asked for by the community</h3><p class=\"ta-l\">When I shared my <a href=\"/work/mega-drive-menu\">Mega Drive menu</a> on r/SEGAGENESIS, one reply asked the obvious next question:</p><ul class=\"quotes\"><li><q>N64 when?</q><cite><img class=\"av\" src=\"/assets/avatars/thaddeusjp.webp\" width=\"36\" height=\"36\" alt=\"\" loading=\"lazy\"><span>u/ThaddeusJP</span></cite></li></ul><p class=\"ta-l\">This is the answer. Like the Mega Drive menu, it's free and open source on <a href=\"https://github.com/hotdog-face/n64-240p-menu\">GitHub</a> for anyone with an EverDrive-64 V3.</p>"
-  },
-  {
-   "type": "text",
-   "html": "<h3>Built on real hardware, tested on the couch</h3><p class=\"ta-l\">The front end started from N64FlashcartMenu, an open-source replacement for the stock menu, with a community cover-art front end. I designed the experience and built it with AI coding tools across about 50 builds, tested on the real console and TV along the way. Playtest notes drove the changes: text that overlapped at 240p, a grid that loaded too slowly, screenshots that vanished while scrolling. My cart's 2014 bootloader turned out to hold a menu of only about 2 MB, so I moved 48 MB of cover art onto the SD card as one indexed file, which also made art load much faster. I wrote up that limit for the upstream project so other owners of this cart don't hit the same wall.</p><p class=\"ta-l\">Later the menu itself started damaging the SD card: it rewrote its history file every time a game launched, and on this cart those rewrites corrupted the card's file table, eventually wiping the menu off the card. Now the menu rewrites its files in place at a fixed size, so launching a game never touches the file table. That fix is confirmed on the console.</p>"
-  },
-  {
-   "type": "text",
-   "html": "<h3>Saving, the last big gap</h3><p class=\"ta-l\">This cart holds a save in its own memory until the menu copies it to the SD card, and my early versions never did. Now you save in the game, press RESET, and the menu stores it, says \"Game saved\" and keeps the previous save as a backup. Forget to press RESET and switch the console off, and my cart still has the save, so the menu stores it the next time you switch on. I tested it on the console with a game for each of the four save types I use.</p>"
+   "html": "<h3>It keeps your saves</h3><p class=\"ta-l\">Save in your game, press RESET, and you're back at the shelf with your progress kept on the SD card. The menu tells you when it's done and hangs on to your previous save, just in case.</p>"
   },
   {
    "type": "image",
@@ -237,7 +217,7 @@
   },
   {
    "type": "text",
-   "html": "<p class=\"ta-l\">The strangest bug was a menu that refused to start, even though every copy on the card was perfect. The file had been split into 28 pieces on a well-filled card, which a computer reads without trouble and a 2014 bootloader apparently doesn't. The same file, stored in one piece, started.</p><p><a href=\"https://github.com/hotdog-face/n64-240p-menu\">View the source on GitHub</a></p>"
+   "html": "<h3>“N64 when?”</h3><p class=\"ta-l\">I shared my <a href=\"/work/mega-drive-menu\">Mega Drive menu</a> on r/SEGAGENESIS, and somebody asked the obvious question:</p><ul class=\"quotes\"><li><q>N64 when?</q><cite><img class=\"av\" src=\"/assets/avatars/thaddeusjp.webp\" width=\"36\" height=\"36\" alt=\"\" loading=\"lazy\"><span>u/ThaddeusJP</span></cite></li></ul><p class=\"ta-l\">So here it is. It's free on <a href=\"https://github.com/hotdog-face/n64-240p-menu\">GitHub</a> for anyone with an EverDrive-64 V3. Bring your own games and box art.</p><p class=\"ta-l\">It's built on <a href=\"https://github.com/Polprzewodnikowy/N64FlashcartMenu\">N64FlashcartMenu</a> and <a href=\"https://github.com/bjerreman/N64FlashcartMenu-N64ever\">N64ever</a>, two open source projects by people who know this console far better than I do. I'm a designer, not an N64 programmer: the design and the testing are mine, and AI tools helped me write the code.</p>"
   }
  ]
 }
