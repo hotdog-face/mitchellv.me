@@ -80,7 +80,7 @@
   },
   {
    "type": "text",
-   "html": "<h3>Ten themes</h3><p class=\"ta-l\">One look wasn't enough for a library like this, so there are ten. Each has its own layout, music and sounds, and you can switch any time without relearning anything.</p><ul><li><b>Japan Box</b> is the one it starts with. The Japanese boxes have some of the best art of the era, so they get the most room.</li><li><b>Showcase</b> fills the screen with a game's artwork and logo.</li><li><b>Paint</b> is a toy paint program, with chunky buttons and a sticker of the cover.</li><li><b>Kiosk</b> is the demo stand at the toy store.</li><li><b>Ice Blue</b> and <b>Atomic Purple</b> come from the see-through consoles.</li><li><b>Pikachu, Classic, iQue and Grape</b> go from very loud to pretty calm.</li></ul>"
+   "html": "<h3>Ten themes</h3><p class=\"ta-l\">One look wasn't enough for a library like this, so there are ten. Each has its own layout, music and sounds, and you can switch any time without relearning anything.</p><ul><li><b>Japan Box</b> is the one it starts with. The Japanese boxes have some of the best art of the era, so they get the most room.</li><li><b>Showcase</b> fills the screen with a game's artwork and logo.</li><li><b>Paint</b> is a toy paint program, with chunky buttons and a sticker of the cover.</li><li><b>Kiosk</b> is the demo stand at the toy store.</li><li><b>Pikachu</b> is cut paper in the colors of the Pikachu console, with one big lightning bolt.</li><li><b>Atomic Purple</b> puts your game in the middle of an atom, with its neighbors in orbit.</li><li><b>Ice Blue, Grape, Classic and iQue</b> go from a snowy mountain to a quiet spotlight.</li></ul>"
   },
   {
    "type": "grid",
@@ -98,7 +98,7 @@
      "name": "theme-pikachu",
      "width": 1280,
      "height": 960,
-     "alt": "Pikachu theme: Pokemon Snap's box tilted over a giant lightning-shaped tail on a yellow burst, with its title in heavy letters",
+     "alt": "Pikachu theme: Pokemon Snap's box over a big cut-paper lightning bolt and an orange sun on yellow, with a red cheek and a blue floor",
      "ratio": 1.3333
     }
    ]
@@ -132,7 +132,7 @@
      "name": "theme-ice",
      "width": 1280,
      "height": 960,
-     "alt": "Ice Blue theme: a clear cartridge of 1080 Snowboarding at the front of a frozen runway, with two more cartridges behind it",
+     "alt": "Ice Blue theme: Tony Hawk's Pro Skater at the front of a row of boxes on the snow, with cut-paper mountains and a coral sun behind",
      "ratio": 1.3333
     },
     {
@@ -140,7 +140,7 @@
      "name": "theme-atomic",
      "width": 1280,
      "height": 960,
-     "alt": "Atomic Purple theme: F-Zero X mounted like a chip on a see-through purple circuit board, wired to four smaller covers",
+     "alt": "Atomic Purple theme: Fighters Destiny in the middle of a purple atom, with four smaller covers riding on its orbits",
      "ratio": 1.3333
     }
    ]
@@ -161,7 +161,7 @@
      "name": "theme-grape",
      "width": 1280,
      "height": 960,
-     "alt": "Grape theme: Majora's Mask at the front of a carousel of covers on glossy purple, with its title below",
+     "alt": "Grape theme: Tetrisphere's box in front of a pink sun, with bunches of grapes hanging above and its title below",
      "ratio": 1.3333
     }
    ]
@@ -172,7 +172,7 @@
   },
   {
    "type": "text",
-   "html": "<h3>When you don't know what to play</h3><ul><li><b>Surprise me.</b> Say how many people are playing, what kind of game you want and how long you've got, and it picks one for you.</li><li><b>Shelves for a mood.</b> Party, Racing, Action, Adventure, Chill and Homebrew.</li><li><b>Stars.</b> Mark the games you love and they get a shelf of their own.</li><li><b>Continue.</b> The last games you played are waiting when you turn the console on.</li></ul><p class=\"ta-l\">Leave it alone and it turns into a store display, playing clips of your games and showing off the box art full screen.</p>"
+   "html": "<h3>When you don't know what to play</h3><ul><li><b>Surprise me.</b> Say how many people are playing, what kind of game you want and how long you've got, and it picks one for you.</li><li><b>Shelves for a mood.</b> Party, Racing, Action, Adventure, Chill, Homebrew, and Mech for giant robots.</li><li><b>Stars.</b> Mark the games you love and they get a shelf of their own.</li><li><b>Continue.</b> The last games you played are waiting when you turn the console on.</li></ul><p class=\"ta-l\">Leave it alone and it turns into a store display, playing clips of your games and showing off the box art full screen.</p>"
   },
   {
    "type": "text",
@@ -205,14 +205,14 @@
   },
   {
    "type": "text",
-   "html": "<h3>It keeps your saves</h3><p class=\"ta-l\">Save in your game, press RESET, and you're back at the shelf with your progress kept on the SD card. The menu tells you when it's done and hangs on to your previous save, just in case.</p>"
+   "html": "<h3>It keeps your saves</h3><p class=\"ta-l\">Save in your game, press RESET, and you're back at the shelf with your progress kept on the SD card. A big green card tells you it worked, and games with a save get a green check on the shelf. It hangs on to your previous save too, just in case.</p>"
   },
   {
    "type": "image",
    "name": "game-saved",
    "width": 1280,
    "height": 960,
-   "alt": "Japan Box theme after a RESET, with a small Game saved message at the top of the screen and Majora's Mask selected",
+   "alt": "Japan Box theme after a RESET: a big green card says Saved, with Super Mario 64's box and a check mark on it",
    "maxWidth": 800
   },
   {
