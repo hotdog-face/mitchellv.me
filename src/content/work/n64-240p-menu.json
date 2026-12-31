@@ -68,14 +68,14 @@
   },
   {
    "type": "text",
-   "html": "<h3>Pick up the box</h3><p class=\"ta-l\">Half the fun of a shelf is picking something up and turning it over. Here you can. The box spins around to show its back, along with the story, the controls and a few tips, like the manual you lost years ago.</p><p class=\"ta-l\">Press A and the box opens, the cartridge drops into the console and the game starts.</p>"
+   "html": "<h3>Pick up the box</h3><p class=\"ta-l\">Half the fun of a shelf is picking something up and turning it over. Here you can. The box spins around to show its back, along with the story, the controls and a few tips, like the manual you lost years ago.</p>"
   },
   {
    "type": "video",
-   "name": "box-and-launch",
+   "name": "box-turn",
    "width": 1280,
    "height": 960,
-   "label": "The Majora's Mask box spins round to show its back with story and badges, then the launch animation drops its cartridge into the console, and the menu comes back saying Game saved",
+   "label": "The Majora's Mask box spins round to show its back, with the story and what the game needs, then turns to the front again",
    "maxWidth": 1000
   },
   {
